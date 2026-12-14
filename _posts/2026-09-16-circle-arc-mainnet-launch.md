@@ -12,7 +12,7 @@ summary:
   - "More than 100 applications are live on day one, including Aave, Uniswap, MetaMask and Binance."
   - "The launch positions Arc as a settlement layer for financial markets, real-time payments and AI agent transactions."
 keywords: "circle arc mainnet, arc blockchain circle, circle arc layer 1, usdc gas fees, arc token circle, blackrock arc validator, dtcc blockchain, agentic economy, genius act stablecoin, crcl stock"
-cover_image: "https://cdn.prod.website-files.com/68af181813eec5493447a1ae/6aa9ab9e788831dc291cbeb3_Blog_Mainnet.jpeg"
+cover_image: /assets/articles-images/circle-arc-mainnet-hero.jpg
 image_alt: "Circle Arc mainnet launch announcement with founding validator logos"
 cover_caption: "Circle's Arc mainnet went live on September 16, 2026 with BlackRock, DTCC, Visa and Mastercard as founding validators."
 sources:
@@ -45,8 +45,10 @@ faq:
     a: "Arc offers sub-second deterministic finality at launch. Circle's roadmap describes a dedicated Payment Sector targeting more than 100,000 transactions per second, which is a stated future goal rather than current throughput."
   - q: "Should I buy CRCL stock because of this?"
     a: "This article is news and analysis, not investment advice. Circle trades on the NYSE under CRCL and its filings, including the risk factors in its Form 10-K, are the appropriate starting point for anyone evaluating the company. Blockchain network launches carry substantial execution risk and partner announcements do not guarantee revenue."
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
 ---
-
 For most of the past decade, the conversation about banks and blockchains has followed a familiar script. A large institution announces a pilot. The pilot runs on a private network nobody outside the consortium can touch. Two years later the press release quietly disappears from the website.
 
 On September 16, 2026, Circle Internet Group tried something structurally different. The company behind USDC switched on the public mainnet of Arc, a Layer 1 blockchain it calls an "Economic Operating System" for the internet. What makes the launch unusual is the list of names running the validators.

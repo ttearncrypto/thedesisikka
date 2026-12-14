@@ -34,6 +34,10 @@ Language: English
 - [Disclaimer](https://ttearncrypto.f9xr.org/thedesisikka/legal/disclaimer/)
 - [Privacy Policy](https://ttearncrypto.f9xr.org/thedesisikka/legal/privacy-policy/)
 - [Terms of Use](https://ttearncrypto.f9xr.org/thedesisikka/legal/terms/)
+- [Affiliate & Advertising Disclosures](https://ttearncrypto.f9xr.org/thedesisikka/legal/disclosures/)
+- [AI Usage Policy](https://ttearncrypto.f9xr.org/thedesisikka/legal/ai-usage/)
+- [Corrections Register](https://ttearncrypto.f9xr.org/thedesisikka/corrections/)
+- [Contact the Newsroom](https://ttearncrypto.f9xr.org/thedesisikka/pages/contact/)
 
 ## Feeds
 

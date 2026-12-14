@@ -22,8 +22,18 @@ sources:
 cover_image: /assets/articles-images/predictfun-developer-dashboard-hero.jpg
 image_alt: "Predict.fun prediction market platform on BNB Chain"
 cover_caption: "Predict.fun's PREDICT token launch was delayed after Binance postponed the spot listing."
+og_image_width: 1200
+og_image_height: 675
+seo_title: "Binance Postpones Predict Listing Hours Before Trade"
+faq:
+  - q: "What happened?"
+    a: "Binance postponed the Predict (PREDICT) spot listing on October 30, 2026, hours before the 10:00 UTC open. Predict.fun also delayed its TGE and airdrop."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-30. Binance postponed the Predict (PREDICT) spot listing on October 30, 2026, hours before PREDICT/USDT, PREDICT/USDC and PREDICT/TRY were due to open at 10:00 UTC."
+  - q: "What are the key details?"
+    a: "Binance gave no reason. The notice landed about nine minutes after the exchange's first statement on a $6.3 billion security incident. Predict.fun delayed its token generation event and Season 1 airdrop claim in line with the listing pause. No new date has been set."
+last_modified_at: '2026-12-12'
 ---
-
 Binance postponed the Predict (PREDICT) spot listing on October 30, 2026, hours before PREDICT/USDT, PREDICT/USDC and PREDICT/TRY were due to open at 10:00 UTC. The exchange gave no reason and set no new date. Predict.fun then delayed its token generation event and Season 1 airdrop claim.
 
 The notice landed about nine minutes after Binance's first public statement on a $6.3 billion security incident. Binance has not said the two events are connected.
@@ -100,3 +110,8 @@ Finally, watch for fake claim sites. No claim is open right now. Any page asking
 PREDICT was hours from its Binance debut when the exchange pulled the listing. Predict.fun's TGE and airdrop moved with it, and MEXC followed.
 
 There is no new date, no stated reason and no confirmed link to the hack. For anyone holding Prime Sale keys or waiting on the airdrop, the only reliable next step is the official announcement.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Binance to Delist 12 Spot Trading Pairs on October 30]({{ '/news/binance-spot-trading-pairs-delisting/' | relative_url }}).

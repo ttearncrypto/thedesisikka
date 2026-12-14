@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Oct 6, 2026: Full List"
-seo_title: "Binance WOTD Answers Oct 6, 2026"
+seo_title: "Binance WOTD Answers Oct 6: Proactive Security Wins"
 date: 2026-10-06
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,8 +24,12 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "The Proactive Security Wins cycle runs October 5 to October 11. Recent rounds carried a 10,000 USDC pool with a five-correct-words plus $50 trading volume bar. Check the live campaign page in-app for the current terms."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
-
 Binance's Word of the Day for October 6, 2026 is live, and it is day two of the **Proactive Security Wins** theme. The round runs through October 11.
 
 One day banked, five to go. If you missed day one, the second daily game is your fastest route to catch up on the five-win target.

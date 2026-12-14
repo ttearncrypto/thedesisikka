@@ -3,8 +3,8 @@ layout: default
 permalink: /legal/editorial-policy/
 title: "Editorial Policy"
 description: "How The DESI Sikka reports, sources and corrects crypto news for readers everywhere."
+last_modified_at: '2026-10-09'
 ---
-
 <div class="meta-strip compact">
   <span>Standards</span>
   <span>How we work</span>

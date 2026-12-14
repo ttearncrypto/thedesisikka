@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Nov 29, 2026: Full List"
-seo_title: "Binance WOTD Answers Nov 29, 2026"
+seo_title: "Binance WOTD Answers Nov 29: TradiFi Products On Binance"
 date: 2026-11-29
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,8 +24,12 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "Binance lists 14 BNB for the TradiFi Products On Binance campaign. Users with at least five correct answers share a 4 BNB pool equally. A second 10 BNB pool goes to users with five correct answers who also hit a $50 trading volume or $30 in NEWT volume, capped at 0.01 BNB per user. Check the live campaign page in-app for the current terms."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
-
 Binance's Word of the Day for November 29, 2026 is live, and it is day seven of the **TradiFi Products On Binance** theme. The campaign closes at 23:59 UTC today, which is 5:29 a.m. IST on November 30.
 
 This is the last puzzle of the week. If you have four correct answers banked, one more gets you to the five-win mark that opens the 4 BNB pool. If you are short, the second daily play is the only way to add a win before the window shuts.

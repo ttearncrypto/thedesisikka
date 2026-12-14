@@ -12,7 +12,7 @@
   {% endif %}
   <meta name="description" content="{% if page.description %}{{ page.description | strip_html | escape | truncate: 200 }}{% else %}{{ site.description | strip_html | escape | truncate: 200 }}{% endif %}">
 
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="canonical" href="{% if page.canonical %}{{ page.canonical | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
 
   {% if site.google_site_verification %}
   <meta name="google-site-verification" content="{{ site.google_site_verification }}">
@@ -73,13 +73,8 @@
   {% else %}{% assign og_type = 'image/png' %}{% endif %}
   <meta property="og:image" content="{{ og_image_url }}">
   <meta property="og:image:type" content="{{ og_type }}">
-  {% if og_image == site.image or og_image == site.social_image %}
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  {% else %}
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="675">
-  {% endif %}
+  <meta property="og:image:width" content="{{ page.og_image_width | default: 1200 }}">
+  <meta property="og:image:height" content="{{ page.og_image_height | default: 630 }}">
   <meta property="og:image:alt" content="{% if page.image_alt %}{{ page.image_alt | escape }}{% else %}{{ site.title }} - {{ site.tagline }}{% endif %}">
 
   {% comment %} ---- Twitter card ---- {% endcomment %}

@@ -1,12 +1,12 @@
 ---
 title: "Binance WOTD Answers Oct 28, 2026: Full List"
-seo_title: "Binance WOTD Answers Oct 28, 2026"
+seo_title: "Binance WOTD Answers Oct 28: Start with Binance AI Pro"
 date: 2026-10-28
 categories: [todays-combo, news]
 tags: [combo]
 author: muskanshaik
 large_text: true
-description: "Binance WOTD answers for October 28, 2026: day three of Start with Binance AI Pro theme with 3 to 8 letter word list. Candidate words are grouped by letter count."
+description: "Binance WOTD answers for October 28, 2026: day three of Start with Binance AI Pro theme with 3 to 8 letter word list. Words are grouped by letter count."
 summary:
   - "Binance's Word of the Day for October 28, 2026 is day three of the Start with Binance AI Pro theme."
   - "Possible answers span 3 to 8 letters, from API and PRO up to PROTOCOL and APPROVAL."
@@ -24,6 +24,11 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "The Start with Binance AI Pro cycle runs October 26 to November 1. Check the live campaign page in-app for the current prize pool and eligibility terms."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
 Binance's Word of the Day for October 28, 2026 is live, and it is day three of the **Start with Binance AI Pro** theme. The round runs through November 1.
 

@@ -3,8 +3,8 @@ layout: default
 permalink: /author/anjanikm/
 title: "Anjani Kr Mishra (AKM)"
 description: "Anjani Kumar Mishra (AKM) is a Hyderabad-based Jr Financial Data Analyst and ACCA Strategic Professional student covering Web3, crypto markets, DeFi and fintech for The DESI Sikka."
+last_modified_at: '2026-11-19'
 ---
-
 {% assign author_posts = site.posts | where: "author", "anjanikm" %}
 {% assign page_author = site.data.authors.anjanikm %}
 

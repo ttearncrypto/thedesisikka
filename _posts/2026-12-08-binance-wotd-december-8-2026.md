@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Dec 8, 2026: Full List"
-seo_title: "Binance WOTD Answers Dec 8, 2026"
+seo_title: "Binance WOTD Answers Dec 8: Hong Kong Stocks on Binance"
 date: 2026-12-08
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,8 +24,12 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "Binance lists 14 BNB for the Hong Kong Stocks on Binance campaign. Users with at least five correct answers share a 4 BNB pool. A second 10 BNB pool goes to users with five correct answers who also hit $50 in non-zero fee trading volume or $30 in NEWT volume. Check the live campaign page in-app for the current terms."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
-
 Binance's Word of the Day for December 8, 2026 is live, and it is day two of the **Hong Kong Stocks on Binance** theme. The round runs through December 13 at 23:59 UTC.
 
 Two puzzles are in, five are left. If you won yesterday, one more this week keeps the five-win target on schedule. If you missed the opener, the second daily play is the fastest way back into the count.

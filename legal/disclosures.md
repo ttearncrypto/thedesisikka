@@ -3,8 +3,8 @@ layout: default
 permalink: /legal/disclosures/
 title: "Disclosures & Conflicts of Interest"
 description: "The DESI Sikka's disclosure policy: holdings, paid coverage, affiliate links and conflicts of interest."
+last_modified_at: '2026-10-09'
 ---
-
 <div class="meta-strip compact">
   <span>Trust &amp; Legal</span>
   <span>Policy</span>

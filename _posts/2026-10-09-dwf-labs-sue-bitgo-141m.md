@@ -15,8 +15,19 @@ sources:
   - "https://www.law360.com/articles/2531198/bitgo-breached-token-lock-up-period-141m-suit-claims"
   - "https://crypto.news/bitgo-sued-for-141m-over-early-token-sales/"
   - "https://www.kucoin.com/news/flash/dwf-labs-affiliate-sues-bitgo-for-141m-over-alleged-token-lockup-violation"
+cover_image: /assets/articles-images/category-exchanges.png
+image_alt: 'Cover illustration for: DWF Labs Affiliates Sue BitGo for $141 Million Over Alleged Token Sales'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+faq:
+  - q: "What happened?"
+    a: "Two firms tied to DWF Labs are suing BitGo for $141 million, claiming the custodian sold locked Falcon Finance and ESPORTS tokens early and crushed their value."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-09. DWF Maas and Falcon Digital, two firms linked to market maker DWF Labs, filed a $141 million claim against BitGo in London's High Court around October 2, 2026."
+  - q: "What are the key details?"
+    a: "The claim says BitGo sold Falcon Finance (FF) and ESPORTS tokens before their lock-ups expired, pushing prices down and cutting the value of what was left. BitGo hasn't publicly responded and no court has ruled on the allegations. The company is also fighting a Galaxy Digital deal dispute and a separate securities class action."
 ---
-
 Two companies tied to crypto market maker DWF Labs are suing BitGo for $141 million. They claim the custodian sold Falcon Finance and ESPORTS tokens while the tokens were still locked, then let the prices slide. The case landed in London's High Court around October 2, 2026, and BitGo hasn't publicly answered yet.
 
 ## Who is suing whom?
@@ -69,3 +80,8 @@ For anyone using a custodian, the practical takeaway doesn't change: read what y
 DWF Labs affiliates want $141 million from BitGo over tokens they say were sold while locked. BitGo hasn't responded, no court has ruled, and the case is young. What matters is whether a custody agreement that promised "don't sell until date X" can be enforced when someone breaks it.
 
 This piece will be updated if BitGo responds or the court makes the filing public.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Soqucoin Goes Live on NonKYC.io With SOQ/BTC and SOQ/USDT Markets]({{ '/news/soqucoin-listing-nonkyc-io/' | relative_url }}).

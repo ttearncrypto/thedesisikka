@@ -3,8 +3,8 @@ layout: default
 permalink: /author/f9xr/
 title: "F9XR News Desk"
 description: "F9XR News Desk is the editorial team behind The DESI Sikka, reporting crypto news, market analysis and policy updates around the clock."
+last_modified_at: '2026-09-16'
 ---
-
 {% assign author_posts = site.posts | where: "author", "newsdesk" %}
 {% assign page_author = site.data.authors.newsdesk %}
 

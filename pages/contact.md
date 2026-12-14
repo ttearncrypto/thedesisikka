@@ -3,8 +3,8 @@ layout: default
 permalink: /pages/contact/
 title: "Contact The DESI Sikka"
 description: "Contact The DESI Sikka for story tips, corrections, press releases, partnerships or advertising. We read every message and reply within two business days."
+last_modified_at: '2026-10-14'
 ---
-
 <div class="meta-strip compact">
   <span>Contact</span>
   <span>We reply</span>

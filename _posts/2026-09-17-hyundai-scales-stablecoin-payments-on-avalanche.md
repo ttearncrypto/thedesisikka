@@ -20,8 +20,17 @@ sources:
   - "https://www.coindesk.com/business/2026/07/10/hyundai-becomes-first-major-south-korean-company-to-introduce-internal-stablecoin-transfers"
   - "https://www.techtimes.com/articles/320206/20260712/seven-minutes-three-jurisdictions-hyundai-card-makes-stablecoin-corporate-wires-real.htm"
   - "https://outposts.io/article/avalanche-payments-collective-tackles-cross-border-1513b738-fe9d-41e3-bde8-f99cbcae13e9"
+og_image_width: 1110
+og_image_height: 796
+faq:
+  - q: "What happened?"
+    a: "Hyundai Card plans to scale stablecoin payments on Avalanche after a live $20,000 USDT treasury wire settled in seven minutes. No wide rollout date yet."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-09-17. Hyundai Card is moving to a scale-testing phase for its Avalanche stablecoin payments experiment after a live $20,000 intercompany transfer settled in about seven minutes in July."
+  - q: "What are the key details?"
+    a: "Hyundai Motor America converted $20,000 into Tether's USDT, sent it across Avalanche to Hyundai Motor Mexico, and converted it back to dollars on arrival. On September 16, Avalanche said Hyundai's next job is proving the operating model runs at higher volume; head of payments Heejung Nam says the economic model holds only if scale works."
+last_modified_at: '2026-12-12'
 ---
-
 Hyundai Card is scaling its stablecoin payment test on the Avalanche network after a live corporate transfer settled in about seven minutes. On September 16, Avalanche said the South Korean payments unit's next job is proving the operating model works at higher volume, the step between a one-off pilot and routine treasury plumbing.
 
 ## What happened in the July pilot
@@ -64,3 +73,6 @@ Korea's future is the wildcard. Amended foreign-exchange rules passed in May tak
 ## Bottom line
 
 Hyundai Card cleared the technical hurdle with a live payment that took seven minutes. The economic hurdle is still ahead: whether the system handles repeated, larger, multi-country treasury volume without the overhead it replaced. Korea's regulators also have to make room at home. A commercial rollout date is unset, so the next test result will say more than any announcement. Our [newsdesk]({{ '/news/welcome-to-the-desi-sikka/' | relative_url }}) will keep tracking the scale phase as it plays out.
+
+## Related reading
+For more context, see [Predict.fun Launches Self-Service Developer Dashboard]({{ '/news/predict-fun-developer-dashboard/' | relative_url }}). For the mechanics behind this story, start with the [learn guides]({{ '/pages/learn/' | relative_url }}).

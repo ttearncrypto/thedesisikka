@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Nov 19, 2026: Full List"
-seo_title: "Binance WOTD Answers Nov 19, 2026"
+seo_title: "Binance WOTD Answers Nov 19: Stock Options Got Better"
 date: 2026-11-19
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,17 +24,24 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess the word in 6 tries; green means correct letter and position, yellow means correct letter wrong position, and grey means not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "Rewards and eligibility are set by Binance in-app and can change by campaign. Check the live campaign page in-app for the current prize pool and terms."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/activity/word-of-the-day/Start-with-Binance-AI-Pro"
 ---
 Binance's Word of the Day for November 19, 2026 is live. Reports point to a **Stock Options Got Better** theme, with candidate words that span 3 to 8 letters.
 
 No confirmed single-word answer is public yet for today. Work from the candidate list below, match it to your tile count, and confirm the active word in your Binance app.
 
-<p style="text-align:center;"><a href="https://www.binance.com/activity/word-of-the-day/Start-with-Binance-AI-Pro?ref=CPA_00EA4TTIGW&utm_medium=web_share_copy"><img src="{{ '/assets/articles-images/WOTD.png' | relative_url }}" alt="Binance Word of the Day (WOTD) puzzle for 2026-11-19" title="Open Binance Word of the Day" loading="lazy" style="max-width:420px;max-height:300px;width:100%;height:auto;border-radius:12px;display:inline-block;object-fit:contain;" /></a></p>
+<p class="affiliate-note"><em>Disclosure: some links on this page are Binance referral links. We may earn a commission if you sign up, at no extra cost to you. It does not change our coverage.</em></p>
+
+<p style="text-align:center;"><a href="https://www.binance.com/activity/word-of-the-day/Start-with-Binance-AI-Pro?ref=CPA_00EA4TTIGW&utm_medium=web_share_copy" rel="sponsored nofollow noopener"><img src="{{ '/assets/articles-images/WOTD.png' | relative_url }}" alt="Binance Word of the Day (WOTD) puzzle for 2026-11-19" title="Open Binance Word of the Day" loading="lazy" style="max-width:420px;max-height:300px;width:100%;height:auto;border-radius:12px;display:inline-block;object-fit:contain;" /></a></p>
 
 ## How to play?
-Guess the word in 6 tries. If you don't have a Binance account, [create one using our referral link](https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en-IN&ref=GRO_28502_HU0O6&utm_source=referral_entrance).
+Guess the word in 6 tries. If you don't have a Binance account, <a href="https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en-IN&ref=GRO_28502_HU0O6&utm_source=referral_entrance" rel="sponsored nofollow noopener" target="_blank">create one using our referral link</a>.
 
-<a href="https://www.binance.com/activity/word-of-the-day/Start-with-Binance-AI-Pro?ref=CPA_00EA4TTIGW&utm_medium=web_share_copy" style="display:inline-block;padding:10px 16px;border:1px solid currentColor;border-radius:8px;text-decoration:none;font-weight:700;">Open Binance WOTD event</a>
+<a href="https://www.binance.com/activity/word-of-the-day/Start-with-Binance-AI-Pro?ref=CPA_00EA4TTIGW&utm_medium=web_share_copy" style="display:inline-block;padding:10px 16px;border:1px solid currentColor;border-radius:8px;text-decoration:none;font-weight:700;" rel="sponsored nofollow noopener">Open Binance WOTD event</a>
 - **Green**: Correct letter, correct position
 - **Yellow**: Correct letter, wrong position
 - **Grey**: Not in the word
@@ -70,4 +77,4 @@ Different accounts can see different word lengths. Count your tiles, then try ca
 
 The November 19, 2026 Binance WOTD is reported under the **Stock Options Got Better** theme. Use the candidate list as a guide, match your tile count, and confirm the active word and rewards in the Binance app. If this is your first time on the desk, we explain crypto basics without the jargon in our [learn guides]({{ '/pages/learn/' | relative_url }}).
 
-<p style="text-align:center;margin:1.25rem 0;"><a href="https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en-IN&ref=GRO_28502_HU0O6&utm_source=referral_entrance"><img src="{{ '/assets/articles-images/binance.png' | relative_url }}" alt="Sign up on Binance using our referral link" title="Create a Binance account using our referral link" loading="lazy" style="max-width:200px;max-height:200px;width:100%;height:auto;border-radius:12px;display:inline-block;object-fit:contain;" /></a></p>
+<p style="text-align:center;margin:1.25rem 0;"><a href="https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en-IN&ref=GRO_28502_HU0O6&utm_source=referral_entrance" rel="sponsored nofollow noopener"><img src="{{ '/assets/articles-images/binance.png' | relative_url }}" alt="Sign up on Binance using our referral link" title="Create a Binance account using our referral link" loading="lazy" style="max-width:200px;max-height:200px;width:100%;height:auto;border-radius:12px;display:inline-block;object-fit:contain;" /></a></p>

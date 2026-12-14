@@ -22,11 +22,24 @@ sources:
   - "https://api.nonkyc.io/api/v2/market/getbysymbol/BCBO%2FBTC"
   - "https://bitcoboost.com/"
   - "https://github.com/Bitcoboost/bitcoboost-core"
-cover_image: https://images.nonkyc.io/announce/5c0874f1-bab3-4509-b1e0-f2f8fa70403d.webp
+cover_image: /assets/articles-images/bitcoboost-bcbo-nonkyc-hero.webp
 cover_caption: "BitcoBoost (BCBO) started trading on NonKYC.io in BCBO/BTC and BCBO/USDT markets on November 6, 2026."
+image_alt: 'Cover illustration for: BitcoBoost (BCBO) Lists on NonKYC.io With BTC and USDT Markets'
+og_image_width: 1200
+og_image_height: 675
+last_modified_at: '2026-12-12'
+seo_title: "BitcoBoost (BCBO) Lists on NonKYC"
+faq:
+  - q: "What happened?"
+    a: "BitcoBoost (BCBO) started trading on NonKYC.io at 09:00 UTC on November 6, 2026. Deposits and withdrawals are open, with a minimum deposit of 20 BCBO."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-11-06. BitcoBoost (BCBO) opened BCBO/BTC and BCBO/USDT markets on NonKYC.io at 09:00 UTC on November 6, 2026, with deposits and withdrawals active and a 20 BCBO minimum deposit."
+  - q: "What are the key details?"
+    a: "BitcoBoost is a proof-of-work chain forked from Bitcoin Core 27.1 and mined with X16RV2 on CPUs and GPUs. The project says there was no premine, ICO, or presale. It supports classic bb1q addresses and quantum-safe bb1z addresses that use ECDSA plus ML-DSA-44 signatures."
 ---
+<p class="affiliate-note"><em>Disclosure: some links on this page are Binance referral links. We may earn a commission if you sign up, at no extra cost to you. It does not change our coverage.</em></p>
 
-BitcoBoost (BCBO) started trading on [NonKYC.io](https://nonkyc.io/?ref=657ee52b7dcff9a0fc0cfa38) at 09:00 UTC on November 6, 2026, in two markets: BCBO/BTC and BCBO/USDT. Deposits and withdrawals are active, and the minimum deposit is 20 BCBO.
+BitcoBoost (BCBO) started trading on <a href="https://nonkyc.io/?ref=657ee52b7dcff9a0fc0cfa38" rel="sponsored nofollow noopener" target="_blank">NonKYC.io</a> at 09:00 UTC on November 6, 2026, in two markets: BCBO/BTC and BCBO/USDT. Deposits and withdrawals are active, and the minimum deposit is 20 BCBO.
 
 The listing puts a small CPU-mined proof-of-work chain on a no-KYC exchange. Day-one liquidity is thin.
 
@@ -91,3 +104,8 @@ The proof of reserve page is labeled beta. Treat it as a signal to verify, not a
 BCBO now trades against BTC and USDT on NonKYC.io, with deposits and withdrawals open. The first session ran from about a cent to nearly 14 cents. A $1,301 pool and $2,821 of first-day volume is the number that matters: the listing is real, and the market is thin.
 
 Read the project's GitHub and explorer before you size anything. The fair-launch claim is the pitch. The chain data is where you check it.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Upbit Indonesia to Delist district0x (DNT) and Hive Dollar (HBD) on December 7, 2026]({{ '/news/upbit-indonesia-delist-dnt-hbd/' | relative_url }}).

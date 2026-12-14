@@ -8,8 +8,8 @@ corrections:
     url: /news/binance-wotd-october-21-2026/
     story: "Binance WOTD Answers Oct 21, 2026: Full List"
     note: "We filed SHARING under the six-letter answers for the Building Agent Rails theme. SHARING has seven letters and belongs in the seven-letter group. The word lists in the October 21 story have been corrected and the story now carries an Updated label."
+last_modified_at: '2026-10-22'
 ---
-
 <div class="meta-strip compact">
   <span>Corrections</span>
   <span>Last updated {{ site.time | date: '%d.%m.%Y' }}</span>

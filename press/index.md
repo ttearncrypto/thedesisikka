@@ -7,8 +7,8 @@ sort: newest
 kicker: Press
 description: "Press releases and company announcements from exchanges, protocols and Web3 projects, published as supplied and clearly labeled as promotional."
 empty_note: "No press releases published yet."
+last_modified_at: '2026-10-14'
 ---
-
 <section class="section shell" style="padding-top:0;">
   <div class="side-card" style="max-width:46rem;">
     <h3>Publishing a press release with us</h3>

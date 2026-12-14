@@ -19,8 +19,20 @@ sources:
   - "https://stockanalysis.com/stocks/nu/"
   - "https://stockanalysis.com/stocks/frhc/"
   - "https://www.morningstar.com/stocks/xnys/nu/quote"
+cover_image: /assets/articles-images/category-exchanges.png
+image_alt: 'Cover illustration for: Binance Futures Adds NU and FRHC Stock Perpetuals at 20x'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+seo_title: "Binance Futures Adds NU and FRHC Stock Perpetuals"
+faq:
+  - q: "What happened?"
+    a: "Binance Futures opens NUUSDT at 09:30 UTC and FRHCUSDT at 09:45 UTC on November 12, 2026, tracking Nu Holdings and Freedom Holding stock with up to 20x."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-11-12. Binance Futures lists NUUSDT at 09:30 UTC and FRHCUSDT at 09:45 UTC on November 12, 2026, both settled in USDT."
+  - q: "What are the key details?"
+    a: "The contracts track Nu Holdings Class A shares (NYSE: NU) and Freedom Holding common stock (Nasdaq: FRHC), with 20x maximum and 24/7 trading. Funding settles every eight hours with a cap of plus or minus 2%, and Binance exempted both contracts from the rule that shortens the interval when funding hits the cap."
 ---
-
 The Binance NUUSDT contract opens at 09:30 UTC on November 12, 2026. The FRHCUSDT perpetual follows 15 minutes later. Both settle in USDT, track Nu Holdings (NYSE: NU) and Freedom Holding (Nasdaq: FRHC), and offer up to 20x.
 
 Neither expires.
@@ -84,3 +96,8 @@ Binance says the products may not be available in every region. European Economi
 ## What is the next date that matters?
 
 Nu reports after the close on November 12. Freedom Holding's next estimated earnings date is November 24, 2026, per stockanalysis.com. FRHC needs the depth more.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Blazecoin (BLZ) Lists on NonKYC.io With a Single BLZ/USDT Market]({{ '/news/blazecoin-blz-nonkyc-listing/' | relative_url }}).

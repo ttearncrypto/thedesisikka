@@ -23,8 +23,20 @@ sources:
   - "https://decrypt.co/382237/binance-sets-aside-6-34b-to-cover-hack-losses-ceo-says-your-assets-are-safe"
   - "https://www.bleepingcomputer.com/news/security/binance-links-63-billion-crypto-theft-to-compromised-devops-laptop/"
   - "https://www.coindesk.com/business/2026/10/30/binance-hack-drained-wallets-backing-customer-assets-reserve-data-shows"
+cover_image: /assets/articles-images/category-exchanges.png
+image_alt: 'Cover illustration for: Binance Confirms $6.3B Hack, Reserves $6.34B as Withdrawals Pause'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+seo_title: "Binance Confirms $6.3B Hack, Reserves $6.34B"
+faq:
+  - q: "What happened?"
+    a: "Binance confirmed a $6.3 billion hack on October 29, 2026. It has reserved $6.34 billion to cover losses, while withdrawals stay paused until November 1."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-30. Binance confirmed a $6.3 billion hack on October 29, 2026, with most funds leaving hot wallets across 10 blockchains in about 20 minutes."
+  - q: "What are the key details?"
+    a: "The exchange has reserved more than $6.34 billion in company funds, including $5 billion already held in the affected tokens, and says user balances will be covered. About $3 billion has been frozen on-chain, including $1.567 billion in USDT and $823 million in USDC, separate from Binance's own reserves."
 ---
-
 Binance confirmed a $6.3 billion theft from its hot wallets on October 29, 2026, the largest crypto hack on record. The exchange says user funds are safe, has set aside more than $6.34 billion of company money to cover losses, and has frozen about $3 billion of the stolen assets.
 
 Withdrawals are still paused. Deposits are open.
@@ -97,3 +109,8 @@ For users, the practical steps are boring. Log in through the official app or we
 Binance has the money set aside and a public timetable for withdrawals and proof of reserves.
 
 The open questions are whether the November 1 restart holds, whether the reserve report shows full backing, and how much of the $3 billion freeze turns into actual recovery. Until withdrawals work again, treat "your funds are safe" as a company statement that still needs the proof of reserves to back it.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Binance Postpones Predict (PREDICT) Listing Hours Before Trading]({{ '/news/binance-postpones-predict-listing/' | relative_url }}).

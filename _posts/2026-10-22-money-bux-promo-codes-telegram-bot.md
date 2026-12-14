@@ -18,8 +18,19 @@ sources:
   - "https://tgregister.com/channel/moneybux_channel"
   - "https://tgscope.io/channel/aird555"
   - "https://blog.mexc.com/crypto-games/money-bux-daily-promo-code-1-september-2026/"
+cover_image: /assets/articles-images/category-altcoins.png
+image_alt: 'Cover illustration for: Money Bux Promo Codes on October 22, 2026: How to Redeem and Where to Look'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+faq:
+  - q: "What happened?"
+    a: "Money Bux promo codes for October 22, 2026: the latest verified batch, how to redeem a code in the Telegram bot, and where fresh codes get posted."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-22. No verified Money Bux code batch for October 22, 2026 is public right now. MEXC's page for today still reads \"Updating soon\"."
+  - q: "What are the key details?"
+    a: "The most recent batch we could verify is the August 2026 set, covering $BUX, spins, a raid pass, gold, diamonds, keys and tickets. Codes are single-use. When one is claimed, the next code on the list is the one that works."
 ---
-
 There is no verified Money Bux promo code list for October 22, 2026. The daily tracker pages that normally publish one, including MEXC's own page for today, are still empty and say "Updating soon".
 
 So here's the honest version: the most recent batch we could verify is the August 2026 set, listed below, and those codes are almost certainly used up. Here is how the code system works, where fresh codes actually appear, and what the project looks like right now.
@@ -94,3 +105,8 @@ Both numbers are still large for a Telegram earning bot, and both are trending d
 There is no fresh Money Bux code batch for October 22, 2026, and we won't pretend otherwise. The August list above is the newest one we could verify, and it is probably spent. Codes rotate daily and die fast, so the bot's own promo section and the code channels are where you need to be, not a static list.
 
 And keep the size of the reward in perspective. A daily code is worth a few thousand in-app gold or a fraction of a TON. If you are putting real money into TON to chase them, you are running the risk backwards.
+
+## Related reading
+
+Track listings, unlocks and token moves in the [altcoin news hub]({{ '/category/altcoins/' | relative_url }}), or see the [full crypto news feed]({{ '/category/news/' | relative_url }}) for market-wide updates.
+For more context, see [Tether Gold Is About to Become Collateral: Ledn Confirms XAUT Loans From November]({{ '/news/tether-gold-xaut-ledn-collateral-loans/' | relative_url }}).

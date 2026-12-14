@@ -22,8 +22,20 @@ sources:
   - "https://www.coingecko.com/en/coins/rocket-pool"
   - "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/Pemberian-Izin-Usaha-Pedagang-Aset-Keuangan-Digital-PT-Upbit-Exchange-Indonesia.aspx"
   - "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Documents/Pages/OJK-Terbitkan-Whitelist-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Dan-Aset-Kripto-Berizin/SP%20226%20OJK%20Terbitkan%20Whitelist%20Penyelenggara%20Perdagangan%20Aset%20Keuangan%20Digital%20dan%20Aset%20Kripto%20Berizin.pdf"
+cover_image: /assets/articles-images/category-exchanges.png
+image_alt: 'Cover illustration for: Upbit Indonesia Lists deBridge and Rocket Pool on BTC and USDT'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+seo_title: "Upbit Indonesia Lists deBridge and Rocket Pool"
+faq:
+  - q: "What happened?"
+    a: "Upbit Indonesia opened DBR/BTC, DBR/USDT, RPL/BTC and RPL/USDT trading at 12:00 WIB on December 1, 2026. Deposits opened 30 minutes after the notice."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-12-01. Upbit Indonesia started DBR and RPL trading against BTC and USDT at 12:00 WIB on December 1, 2026, or 05:00 UTC."
+  - q: "What are the key details?"
+    a: "Deposits for both tokens opened 30 minutes after the exchange posted the notice. deBridge (DBR) is a cross-chain protocol that settles trades through solvers and holds no shared pool. It calls the design 0-TVL."
 ---
-
 Upbit Indonesia opened trading for deBridge (DBR) and Rocket Pool (RPL) at 12:00 WIB on December 1, 2026, or 05:00 UTC. The Upbit Indonesia listing covers four pairs: DBR/BTC, DBR/USDT, RPL/BTC and RPL/USDT. Deposits went live 30 minutes after the exchange published the notice.
 
 Both tokens trade against BTC and USDT. Neither has a rupiah pair, so Indonesian users need BTC or USDT in their account to trade either one.
@@ -134,3 +146,8 @@ Watch the first week of volume. A listing on a second Upbit venue can add users,
 Rocket Pool's next test is whether Saturn 1 revenue reaches RPL holders in size, while deBridge's is whether solver-based volume keeps growing without a shared pool. Neither answer comes from the listing itself.
 
 If the new pairs trade thin, the listing widens access without adding demand. That is the gap to watch.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Bitget Hack: Ethereum Withdrawals Reopen Sept 29, USDT Waits Until Sept 30 After $387.5M Theft]({{ '/news/bitget-hack-withdrawals-restart/' | relative_url }}).

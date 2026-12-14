@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Sept 20, 2026: Full List"
-seo_title: "Binance WOTD Answers Sept 20, 2026"
+seo_title: "Binance WOTD Answers Sep 20: Binance Stock Options"
 date: 2026-09-20
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,8 +24,12 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "For the Binance Stock Options cycle, the pool is listed at 3,000 USDC for users who bank at least five correct answers, per Binance's announcement. Binance can change the pool or rules without notice, so check the live campaign page in-app."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
-
 Binance's Word of the Day for September 20, 2026 is live, and it is the last round of the Binance Stock Options theme. The cycle closes at 23:59 UTC tonight. Get the right word and you bank another win toward this campaign's pool.
 
 If you are sitting on four correct answers, today decides whether you cross into five. That is the threshold Binance lists for a share of the 3,000 USDC pool in this cycle.

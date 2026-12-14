@@ -21,8 +21,20 @@ sources:
   - "https://dphn.ai/network"
   - "https://www.coingecko.com/en/coins/collector-crypt"
   - "https://www.coingecko.com/en/coins/dolphin-2"
+cover_image: /assets/articles-images/category-exchanges.png
+image_alt: 'Cover illustration for: Upbit Indonesia Lists CARDS and POD on BTC and USDT Markets'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+seo_title: "Upbit Indonesia Lists CARDS and POD on BTC, USDT"
+faq:
+  - q: "What happened?"
+    a: "Upbit Indonesia opened CARDS/BTC, CARDS/USDT, POD/BTC and POD/USDT trading at 12:00 WIB on November 9, 2026. Deposits opened 30 minutes after the notice."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-11-09. Upbit Indonesia started CARDS and POD trading against BTC and USDT at 12:00 WIB on November 9, 2026, or 05:00 UTC."
+  - q: "What are the key details?"
+    a: "Deposits for both tokens opened 30 minutes after the exchange posted the notice. Collector Crypt (CARDS) turns physical trading cards into Solana NFTs and runs a gacha-style pack business."
 ---
-
 Upbit Indonesia opened trading for Collector Crypt (CARDS) and Dolphin (POD) at 12:00 WIB on November 9, 2026. That is 05:00 UTC. The Upbit Indonesia listing covers four pairs: CARDS/BTC, CARDS/USDT, POD/BTC and POD/USDT. Deposits went live 30 minutes after the exchange published the notice.
 
 Both CARDS and POD trade against BTC and USDT. Neither has a rupiah pair, so Indonesian users need BTC or USDT in their account to trade either token.
@@ -95,3 +107,8 @@ Third, the pair. There is no CARDS/IDR or POD/IDR market. You need BTC or USDT t
 CARDS gets another monthly release from its locked insider allocation on December 29, 2026. That adds supply regardless of how the new pairs trade.
 
 For POD, watch revenue. If inference demand grows, the buyback story has something behind it. If it does not, a $225.2 million FDV sits far above a $37.7 million market cap with no earnings to close the gap.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Binance Futures Adds NU and FRHC Stock Perpetuals at 20x]({{ '/news/binance-nu-frhc-perpetuals/' | relative_url }}).

@@ -20,11 +20,24 @@ sources:
   - "https://bitcoinpurity.org/safety/"
   - "https://api.nonkyc.io/api/v2/market/getbysymbol/BTC1%2FUSDT"
   - "https://bitcointalk.org/index.php?topic=5597609.0"
-cover_image: https://images.nonkyc.io/announce/72766079-d1ce-43d8-a2e8-62e87ef23f2d.webp
+cover_image: /assets/articles-images/bitcoin-purity-btc1-nonkyc-hero.webp
 cover_caption: "Bitcoin Purity (BTC1) started trading on NonKYC.io in a BTC1/USDT market on October 27, 2026."
+image_alt: 'Cover illustration for: Bitcoin Purity (BTC1) Lists on NonKYC.io With BTC1/USDT Market'
+og_image_width: 1200
+og_image_height: 675
+last_modified_at: '2026-12-12'
+seo_title: "Bitcoin Purity (BTC1) Lists on NonKYC"
+faq:
+  - q: "What happened?"
+    a: "Bitcoin Purity (BTC1) started trading on NonKYC.io at 11:30 UTC on October 27, 2026. Deposits and withdrawals are open, with a 0.25 BTC1 minimum deposit."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-30. Bitcoin Purity (BTC1) opened a single BTC1/USDT market on NonKYC.io at 11:30 UTC on October 27, 2026, with a 0.25 BTC1 minimum deposit and a 0.2% base trading fee."
+  - q: "What are the key details?"
+    a: "Bitcoin Purity is a Bitcoin Knots fork that makes BIP110 Reduced Data rules permanent. It keeps SHA-256d mining and 10-minute blocks. The project describes BTC1 as a label for a chain that keeps Bitcoin's addresses and transaction format. It says no new asset was issued."
 ---
+<p class="affiliate-note"><em>Disclosure: some links on this page are Binance referral links. We may earn a commission if you sign up, at no extra cost to you. It does not change our coverage.</em></p>
 
-Bitcoin Purity (BTC1) began trading on [NonKYC.io](https://nonkyc.io/?ref=657ee52b7dcff9a0fc0cfa38) at 11:30 UTC on October 27, 2026, in a single BTC1/USDT market. Deposits and withdrawals are active, the minimum deposit is 0.25 BTC1, and the venue runs without identity checks.
+Bitcoin Purity (BTC1) began trading on <a href="https://nonkyc.io/?ref=657ee52b7dcff9a0fc0cfa38" rel="sponsored nofollow noopener" target="_blank">NonKYC.io</a> at 11:30 UTC on October 27, 2026, in a single BTC1/USDT market. Deposits and withdrawals are active, the minimum deposit is 0.25 BTC1, and the venue runs without identity checks.
 
 The listing gives the Bitcoin fork another venue outside NestEx and NeoxEX. It also attaches a ticker to a project that says it does not have one.
 
@@ -89,3 +102,8 @@ The proof of reserve page is labeled beta, so treat it as a signal to verify, no
 BTC1 now trades against USDT on NonKYC.io, three days after the market opened. The listing is live and the book is small.
 
 The details that matter sit in the project's own documentation. It is a Bitcoin fork that claims continuity, carries no new token, and skips replay protection. Read the safety page before moving size onto it.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Upbit to Delist Blur (BLUR) on November 30, 2026]({{ '/news/upbit-delist-blur-november-30/' | relative_url }}).

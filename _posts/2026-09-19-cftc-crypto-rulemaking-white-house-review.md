@@ -19,9 +19,20 @@ sources:
   - "https://www.crypto-news-flash.com/cftc-sends-crypto-rules-to-white-house-as-clarity-stalls/"
   - "https://www.tronweekly.com/cftc-moves-on-crypto-rules-after-senate-block/"
   - "https://www.galaxy.com/insights/research/clarity-act-failed-senate-vote-49-50-postmortem-crypto-regulation-2026"
+cover_image: /assets/articles-images/category-regulation.png
+image_alt: 'Cover illustration for: CFTC Sends Crypto Market Rulemaking to White House for Review as CLARITY Act Stalls'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+faq:
+  - q: "What happened?"
+    a: "The CFTC sent its crypto market rules to the White House for review, two days after Senate blocked the CLARITY Act 49-50. Draft text isn't public yet."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-09-19. The CFTC filed a prerule titled Regulation Crypto Asset Transactions and Regulation Crypto Asset Markets, RIN 3038-AF80, with the White House's OIRA on September 17, two days after the Senate failed to advance the CLARITY Act in a 49-50 vote."
+  - q: "What are the key details?"
+    a: "The filing is an early-stage prerule, so the text is not public and it creates no compliance duties yet. Chairman Michael Selig says the CFTC will build a crypto derivatives framework on its own authority after the bill's failure, a fallback route he and Treasury Secretary Scott Bessent flagged for months."
 ---
-
-Two days after the Senate blocked the CLARITY Act, the CFTC sent its crypto market structure rulemaking to the White House for review. The Office of Information and Regulatory Affairs (OIRA), the office that vets federal rules before they reach the public, logged the derivatives regulator's filing on September 17 under the title "Regulation Crypto Asset Transactions and Regulation Crypto Asset Markets," identification number RIN 3038-AF80.
+Two days after the Senate blocked the CLARITY Act, the CFTC sent its crypto market structure rulemaking to the White House for review. The Office of Information and Regulatory Affairs logged the filing on September 17 under the title "Regulation Crypto Asset Transactions and Regulation Crypto Asset Markets," RIN 3038-AF80.
 
 For now, this is the closest thing the US has to a crypto regulatory timeline, and the agency is driving it.
 
@@ -66,3 +77,7 @@ The market is pricing the bill like this. Polymarket odds of the CLARITY Act bec
 ## Bottom line
 
 The CFTC moved first after the CLARITY Act collapsed, filing this rulemaking with the White House within days of the vote. But it filed a prerule, the softest official step in federal rulemaking, and the working text is still locked away. An agency can build a bridge with the authority it already has, yet only Congress can write a law that survives the next election. Watch the OIRA timeline and the first public draft of the proposal; those will tell you whether this becomes a real framework or just a paper trail.
+
+## Related reading
+
+Policy changes land first in the [crypto regulation hub]({{ '/category/regulation/' | relative_url }}). For India-specific tax and compliance context, start with the [learn guides]({{ '/pages/learn/' | relative_url }}) and the [crypto news feed]({{ '/category/news/' | relative_url }}).

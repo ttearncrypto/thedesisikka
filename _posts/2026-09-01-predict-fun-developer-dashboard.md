@@ -19,8 +19,17 @@ sources:
   - "https://developers.predict.fun/"
   - "https://predict.fun/"
   - "https://news.predict.fun/predict-fun-announces-strategic-funding-round-with-yzi-labs-and-susquehanna-crypto"
+og_image_width: 1200
+og_image_height: 675
+faq:
+  - q: "What happened?"
+    a: "Predict.fun's new developer dashboard lets builders create apps, generate API keys, monitor usage, and manage rate limits without manual support requests."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-09-01. Predict.fun launched a self-service developer dashboard on September 1, 2026, replacing Discord support tickets for API access."
+  - q: "What are the key details?"
+    a: "Builders can create apps, generate API keys, monitor usage, request higher rate-limit tiers, and import existing keys from one portal. New trade burst limits cap order creation and cancellation calls per second, on by default for every new application."
+last_modified_at: '2026-12-12'
 ---
-
 Predict.fun launched a self-service developer dashboard on September 1, 2026. Builders can now create applications, generate API keys, monitor usage, and manage rate limits without opening a Discord support ticket. The BNB Chain prediction market is betting that third-party apps keep its $1.8 billion book growing.
 
 Until now, getting a key meant joining Discord and filing a support ticket. That loop is gone for new apps. Teams with existing integrations can import their old keys and run everything from one screen, per the [announcement on X](https://x.com/predictdotfun/status/2094802487706612216).
@@ -81,3 +90,6 @@ There's the US question too. An API key is a credential. Holding one does not au
 ## Bottom line
 
 Predict.fun replaced a ticket queue with a product. Developers can go from idea to working API key in minutes, and the trade burst controls show the platform is planning for serious automated order flow. Self-service access is what turns a prediction market into infrastructure that other apps build on. Watch the unpublished ceilings and key-import behavior before you move production traffic. Our [newsdesk]({{ '/news/welcome-to-the-desi-sikka/' | relative_url }}) will keep tracking how the dashboard settles in.
+
+## Related reading
+For more context, see [Hyundai Plans to Scale Stablecoin Payments on Avalanche]({{ '/news/hyundai-scales-stablecoin-payments-on-avalanche/' | relative_url }}).

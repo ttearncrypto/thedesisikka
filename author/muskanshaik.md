@@ -3,8 +3,8 @@ layout: default
 permalink: /author/muskanshaik/
 title: "Muskaan Shaik (مسکان شیخ)"
 description: "Muskaan Shaik is a freelance crypto reporter covering exchange products, trading campaigns and quick-turn explainers for The DESI Sikka."
+last_modified_at: '2026-09-16'
 ---
-
 {% assign author_posts = site.posts | where: "author", "muskanshaik" %}
 {% assign page_author = site.data.authors.muskanshaik %}
 

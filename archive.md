@@ -3,8 +3,8 @@ layout: default
 permalink: /archive/
 title: "Archive"
 description: "Every story The DESI Sikka has published, grouped by month and listed newest first."
+last_modified_at: '2026-10-01'
 ---
-
 <div class="meta-strip compact">
   <span>Archive</span>
   <span>{{ site.posts.size }} stories</span>

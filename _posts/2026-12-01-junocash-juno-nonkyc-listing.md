@@ -25,10 +25,21 @@ sources:
   - "https://www.coingecko.com/en/coins/junocash"
   - "https://junocash.xplorer.info/"
   - "https://www.btse.com/en/trading/JUNO-USDT"
-cover_image: https://images.nonkyc.io/announce/bdd59bdf-d747-48bc-8b76-af1b9449415d.webp
+cover_image: /assets/articles-images/junocash-juno-nonkyc-hero.webp
 cover_caption: "Junocash (JUNO) started trading on NonKYC.io in a single JUNO/USDT market on November 25, 2026."
+image_alt: 'Cover illustration for: Junocash (JUNO) Lists on NonKYC.io With a Single JUNO/USDT Market'
+og_image_width: 1200
+og_image_height: 675
+last_modified_at: '2026-12-12'
+seo_title: "Junocash (JUNO) Lists on NonKYC With JUNO/USDT"
+faq:
+  - q: "What happened?"
+    a: "Junocash (JUNO), a privacy-only proof-of-work coin, opened a JUNO/USDT market on NonKYC.io on November 25, 2026. Deposits need 25 JUNO and 10 confirmations."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-12-01. Junocash (JUNO) opened a single JUNO/USDT market on NonKYC.io on November 25, 2026. Deposits and withdrawals are active."
+  - q: "What are the key details?"
+    a: "The minimum deposit is 25 JUNO. NonKYC credits a deposit after 10 confirmations, about 10 minutes at a 60-second block time. Junocash is a proof-of-work chain with mandatory Orchard privacy, a 21 million cap, and RandomX CPU mining. It has no premine or founder tax."
 ---
-
 Junocash (JUNO) opened a single JUNO/USDT market on NonKYC.io on November 25, 2026. NonKYC set the open for 06:20 UTC. Deposits and withdrawals are live, the minimum deposit is 25 JUNO, and the exchange credits a deposit after 10 confirmations, about 10 minutes at a 60-second block time.
 
 The Junocash NonKYC listing puts a privacy-only coin on a no-KYC exchange. The pairing makes sense. The market around it is small.
@@ -102,3 +113,8 @@ Bookmark nonkyc.io rather than following a link from a group chat.
 Junocash now has a USDT market on a venue that matches its design. Deposits and withdrawals work, the chain is producing blocks, and another venue already runs a JUNO/USDT pair: BTSE, where CoinGecko puts 24-hour volume near $31,000.
 
 Watch the pool. If it stays near $792 and volume stays near $224, JUNO has a new door and the same small crowd. The pairing is a fit. The depth is the open question.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Upbit Indonesia Lists deBridge and Rocket Pool on BTC and USDT]({{ '/news/upbit-indonesia-lists-dbr-rpl/' | relative_url }}).

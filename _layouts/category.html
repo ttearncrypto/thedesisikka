@@ -23,6 +23,12 @@ layout: default
     {% endif %}
   </header>
 
+  {% if content and content != empty %}
+  <div class="prose category-intro" style="margin-bottom:2rem;">
+    {{ content }}
+  </div>
+  {% endif %}
+
   {% assign cat_posts = site.categories[page.cat_slug] %}
   {% assign cat_pinned = cat_posts | where: 'pinned', true %}
   {% assign cat_rest = cat_posts | where_exp: 'p', 'p.pinned != true' %}

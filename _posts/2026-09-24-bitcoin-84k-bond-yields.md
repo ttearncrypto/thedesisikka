@@ -19,8 +19,19 @@ sources:
   - "https://coinpedia.org/news/bitcoin-drops-to-84k-as-bond-yields-hit-5-11-what-next/"
   - "https://walletinvestor.com/news/crypto-news/bitcoin-falls-below-86000-etf-cost-basis-as-treasury-yields-hit-a-2007-high/"
   - "https://en.theblockbeats.news/flash/368729"
+cover_image: /assets/articles-images/category-bitcoin.png
+image_alt: 'Cover illustration for: Bitcoin Falls to $84K as Bond Yields Hit 2007 High After $1.7B ETF Rally'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+faq:
+  - q: "What happened?"
+    a: "Bitcoin fell to about $84,340 on September 24 as Treasury yields hit a 2007 high, sending long liquidations to $444 million in a single day, per CoinGlass."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-09-24. Bitcoin slid about 2% to near $84,340 on September 24, and long positions worth $444 million were liquidated in 24 hours, the most since September 15, per CoinGlass data."
+  - q: "What are the key details?"
+    a: "The trigger came from outside crypto: the 10-year US Treasury yield hit 5.11%, a level last seen in 2007, after a hot PMI print and a hawkish Fed remark. The pullback followed a rally driven by US spot bitcoin ETFs, which took in $999 million on Monday and $714.7 million on Tuesday, per Farside data."
 ---
-
 Bitcoin fell about 2% to near $84,340 on September 24, wiping $444 million in long positions in 24 hours, after a rally built on record US ETF inflows ran into the highest Treasury yields since 2007. The 10-year yield touched 5.11%, and the market gave back a chunk of the week's gains.
 
 A liquidation is when an exchange force-closes a margin position because the trader's collateral no longer covers the loss. Exchanges report it millions of dollars at a time, which is why you see it quoted in lump sums.
@@ -68,3 +79,8 @@ Indian holders do not get to skip this either way. The flat 30% tax on gains and
 ## Bottom line
 
 Bitcoin's week is a contest between two charts. Fund flows say institutions were buying through Monday; the bond market says the cost of sitting on a no-yield asset just went up to a 2007 high. The next tell is Thursday's ETF print and whether the 10-year yield holds at 5% or pushes higher. Until then, the $84,000 band is the pivot, with $96,700 above and $77,000 below.
+
+## Related reading
+
+Follow the [Bitcoin news hub]({{ '/category/bitcoin/' | relative_url }}) for price, ETF and on-chain coverage, or browse the [full crypto news feed]({{ '/category/news/' | relative_url }}) for the latest reporting.
+For more context, see [Bitcoin's quiet quarter is over. Here's what changed this week.]({{ '/news/bitcoin-quiet-quarter-over/' | relative_url }}).

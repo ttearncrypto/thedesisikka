@@ -17,7 +17,8 @@ sitemap: false
       <title>{{ site.title | xml_escape }}</title>
       <link>{{ site.url }}{{ site.baseurl }}/</link>
     </image>
-    {% for post in site.posts limit: 20 %}
+    {% assign feed_posts = site.posts | where_exp: "p", "p.categories[0] != 'todays-combo'" %}
+    {% for post in feed_posts limit: 20 %}
     {% assign rss_slug = post.author | default: 'newsdesk' %}{% assign rss_author = site.data.authors[rss_slug] | default: site.data.authors.newsdesk %}
     {% assign rss_img = post.cover_image | default: post.image | default: site.image %}
     <item>

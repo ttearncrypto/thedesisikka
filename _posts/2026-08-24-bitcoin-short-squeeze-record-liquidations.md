@@ -12,9 +12,21 @@ summary:
   - "Holding above $77,000 keeps the move alive; a reclaim of $80,000 extends it. Weekly ETF flows are the tell."
 keywords: "bitcoin short squeeze, bitcoin liquidations, btc price analysis, crypto etf inflows, bitcoin india tax"
 image_alt: "Biggest bitcoin short squeeze since 2021 — The DESI Sikka"
+cover_image: /assets/articles-images/category-bitcoin.png
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.coinglass.com/LiquidationData"
+faq:
+  - q: "What happened?"
+    a: "About $3 billion in bitcoin shorts were force-closed in 24 hours, the biggest squeeze since 2021. What forced buying means for this rally and what to watch."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-08-24. Bitcoin jumped past $77,000 this week as roughly $3 billion in short bets were force-closed, the largest crypto short squeeze since 2021."
+  - q: "What are the key details?"
+    a: "The trigger came from Washington: the US Treasury doubled its bond buyback ceiling to $4 billion per operation, and policy signals turned friendlier. Record ETF inflows, about $2.6 billion across bitcoin and ethereum funds, provided the real-demand layer behind the move."
 ---
-
-A bet against bitcoin just became one of the most expensive trades of 2026.
+A bet against bitcoin just became one of the most expensive trades of 2026. Roughly $3 billion in crypto shorts were force-closed in a single 24-hour window, about 92% of the damage, and BTC ran from near $63,000 to almost $79,500 before settling around $77,000. Here is how it happened.
 
 In a single 24-hour window this week, roughly $3 billion in crypto short positions got force-closed. Shorts made up about 92% of that damage. By most counts it was the largest short-side wipeout since 2021.
 
@@ -65,3 +77,8 @@ The squeeze told us positioning was lopsided and leverage was stacked on one sid
 You don't need to predict Monday. You need a position you can hold through either level breaking.
 
 The squeeze is over. Now we find out who actually wants to own bitcoin at $77,000.
+
+## Related reading
+
+Follow the [Bitcoin news hub]({{ '/category/bitcoin/' | relative_url }}) for price, ETF and on-chain coverage, or browse the [full crypto news feed]({{ '/category/news/' | relative_url }}) for the latest reporting.
+For more context, see [Bitcoin Falls to $84K as Bond Yields Hit 2007 High After $1.7B ETF Rally]({{ '/news/bitcoin-84k-bond-yields/' | relative_url }}).

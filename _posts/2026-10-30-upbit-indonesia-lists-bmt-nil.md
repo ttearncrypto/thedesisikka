@@ -21,6 +21,19 @@ sources:
   - "https://www.theblock.co/price/nillion"
   - "https://koinbulteni.com/en/upbit-announces-listing-this-altcoin-on-a-new-market-price-surges-63-290856.html"
   - "https://en.bloomingbit.io/feed/news/123021"
+cover_image: /assets/articles-images/category-exchanges.png
+image_alt: 'Cover illustration for: Upbit Indonesia Lists Bubblemaps (BMT) and Nillion (NIL) on BTC and USDT'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+seo_title: "Upbit Indonesia Lists BMT and NIL on BTC, USDT"
+faq:
+  - q: "What happened?"
+    a: "Upbit Indonesia opened BMT/BTC, BMT/USDT, NIL/BTC and NIL/USDT trading at 12:00 WIB on October 29, 2026, with deposits live 30 minutes after the notice."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-30. Upbit Indonesia opened BMT/BTC, BMT/USDT, NIL/BTC and NIL/USDT trading at 12:00 WIB on October 29, 2026, with deposits live 30 minutes after the notice."
+  - q: "What are the key details?"
+    a: "Bubblemaps is an on-chain analytics platform. BMT pays for Intel Desk investigations and premium tools. Nillion is privacy-preserving compute infrastructure. NIL pays for services and staking on Blacklight."
 ---
 Upbit Indonesia opened Bubblemaps (BMT) and Nillion (NIL) trading against BTC and USDT at 12:00 WIB on October 29, 2026. Deposits went live 30 minutes after the notice. Neither token got a rupiah pair.
 
@@ -89,3 +102,8 @@ On the Nillion side, track staking and node counts on the project dashboard. Mor
 BMT and NIL now trade against BTC and USDT on Upbit Indonesia, with no rupiah pair. Both got a Korean won listing in the past week, both popped on the news, and both cooled before the Indonesian market opened.
 
 The listing is live. The next tests are liquidity in the four new books, the November token releases, and whether Nillion's staking metrics keep growing after its L1 launch.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Binance Resumes Withdrawals in Phases After Security Incident]({{ '/news/binance-security-incident-recovery-withdrawals-resume/' | relative_url }}).

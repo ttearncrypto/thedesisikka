@@ -20,10 +20,21 @@ sources:
   - "https://blazecoin.co.uk/Exchange"
   - "https://bitcointalk.org/index.php?topic=5597142.0"
   - "https://x.com/nonkyc_exchange"
-cover_image: https://images.nonkyc.io/announce/4c726ad5-7679-4018-94e6-fc9b434d356b.webp
+cover_image: /assets/articles-images/blazecoin-blz-nonkyc-hero.webp
 cover_caption: "Blazecoin (BLZ) started trading on NonKYC.io in a single BLZ/USDT market on November 12, 2026."
+image_alt: 'Cover illustration for: Blazecoin (BLZ) Lists on NonKYC.io With a Single BLZ/USDT Market'
+og_image_width: 1200
+og_image_height: 675
+last_modified_at: '2026-12-12'
+seo_title: "Blazecoin (BLZ) Lists on NonKYC With BLZ/USDT"
+faq:
+  - q: "What happened?"
+    a: "Blazecoin (BLZ) opened a single BLZ/USDT market on NonKYC.io at 11:15 UTC on November 12, 2026, with a 1,000 BLZ minimum deposit and 20 confirmations."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-11-12. Blazecoin (BLZ) started trading on NonKYC.io at 11:15 UTC on November 12, 2026, in one market: BLZ/USDT."
+  - q: "What are the key details?"
+    a: "Deposits and withdrawals are open. The minimum deposit is 1,000 BLZ, and credits land after 20 confirmations, about 10 minutes. BLZ is a scrypt proof-of-work coin on its own chain since May 2014, rebuilt in 2026 on Bitcoin Core 28 with post-quantum signatures since block 4,250,000."
 ---
-
 Blazecoin (BLZ) opened a single BLZ/USDT market on NonKYC.io at 11:15 UTC on November 12, 2026. Deposits and withdrawals are live, the minimum deposit is 1,000 BLZ, and the exchange credits deposits after 20 confirmations. The Blazecoin NonKYC listing is the coin's second live venue.
 
 At 16:32 UTC, about five hours after the open, the pair had traded 399,180 BLZ for $467.74, according to NonKYC's market API. Last price: $0.00097962. The session high of $0.0018535 was more than double the low of $0.00087673.
@@ -105,3 +116,8 @@ Indian residents still owe the 30% flat tax on crypto gains and 1% TDS on transf
 The first checkpoint is CoinGecko's re-tracking request. CoinMarketCap comes later, and it depends on volume the pair has not shown yet.
 
 After that, watch the pool balance and the daily volume. If the pool stays near $700 and volume stays under $1,000 a day, BLZ has two markets and one small crowd. The second listing widens access. Buyers are a separate question.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Junocash (JUNO) Lists on NonKYC.io With a Single JUNO/USDT Market]({{ '/news/junocash-juno-nonkyc-listing/' | relative_url }}).

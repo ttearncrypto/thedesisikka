@@ -36,7 +36,7 @@ layout: default
     {% comment %} ---- Featured image space ---- {% endcomment %}
     <figure class="article-cover cover-{{ cat_slug }}">
       {% if page.cover_image %}
-        <img src="{{ page.cover_image | relative_url }}" alt="{{ page.title | escape }}" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async">
+        <img src="{{ page.cover_image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="{{ page.og_image_width | default: 1200 }}" height="{{ page.og_image_height | default: 630 }}" loading="eager" fetchpriority="high" decoding="async">
         {% if page.cover_caption %}<figcaption class="cover-caption">{{ page.cover_caption }}</figcaption>{% endif %}
       {% else %}
         <span class="cover-glyph" aria-hidden="true"></span>
@@ -202,7 +202,9 @@ layout: default
     <section class="post-section wotd-hub-strip">
       <div class="summary-box">
         <h2>All Binance WOTD answers, one place</h2>
-        <p>Bookmark the <a href="{{ '/pages/binance-wotd-answers/' | relative_url }}">Binance WOTD answer hub</a> to browse and compare every daily word list for the current cycle in a single view.</p>
+        {% assign anchor_variants = "Binance WOTD answer hub|today's Binance WOTD answers|the full Binance WOTD archive|how the Binance WOTD puzzle works" | split: "|" %}
+    {% assign anchor_i = page.date | date: '%d' | plus: 0 | modulo: 4 %}
+    <p>Bookmark <a href="{{ '/pages/binance-wotd-answers/' | relative_url }}">{{ anchor_variants[anchor_i] }}</a> to browse and compare every daily word list for the current cycle in a single view.</p>
       </div>
     </section>
     {% endif %}
@@ -290,6 +292,7 @@ layout: default
 </script>
 
 <script type="application/ld+json">
+{% assign pub_logo = site.publisher_logo | default: site.logo %}
 {
   "@context": "https://schema.org",
   "@type": "{% if is_opinion %}OpinionNewsArticle{% else %}NewsArticle{% endif %}",
@@ -322,7 +325,7 @@ layout: default
     "name": {{ site.title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ site.url | append: site.baseurl | append: site.logo | jsonify }}
+      "url": {{ site.url | append: site.baseurl | append: pub_logo | jsonify }}
     },
     "sameAs": [
       "https://twitter.com/{{ site.twitter_username }}",

@@ -19,8 +19,19 @@ sources:
   - "https://www.coindesk.com/markets/2026/02/09/tether-s-gold-stash-tops-usd23-billion-as-buying-outpaces-nation-states-jefferies-says"
   - "https://www.kitco.com/news/article/2026-05-04/tether-gold-reserves-surge-36-q1-33-billion-uncertainty-drives-demand-hard"
   - "https://www.kraken.com/convert/xaut/usd"
+cover_image: /assets/articles-images/category-altcoins.png
+image_alt: 'Cover illustration for: Tether Gold Is About to Become Collateral: Ledn Confirms XAUT Loans From November'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+faq:
+  - q: "What happened?"
+    a: "Ledn says XAUT-backed loans go live in November 2026, letting holders borrow stablecoins against tokenized gold without selling the gold underneath it."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-22. Ledn confirmed on October 20, 2026 that loans backed by Tether Gold (XAUT) start rolling out in November 2026."
+  - q: "What are the key details?"
+    a: "The product mirrors Ledn's bitcoin-backed loans: collateral is held one-for-one, never lent out, and loans are drawn and repaid in USDT or USAT. Tether says it holds roughly $23 billion of physical gold, with one fine troy ounce in Swiss vaults behind every XAUT token."
 ---
-
 Ledn confirmed on October 20 that loans backed by Tether Gold start rolling out in November 2026. You'll pledge tokenized gold, borrow USDT or USAT against it, and hold on to the gold exposure as long as the loan stays healthy.
 
 That is the first time a crypto lender has put tokenized bullion up as collateral on a retail product. Gold-backed lending has belonged to central banks, bullion dealers and large banks. Tokenizing the bar is what moves it onto a crypto app.
@@ -80,3 +91,8 @@ The wider market for tokenized gold passed $5.21 billion in early October, and X
 Ledn has confirmed that XAUT-backed loans start arriving in November 2026, with USDT and USAT loans against tokenized gold that stays in custody and never gets lent out. The company's record, an $11 billion-plus lending book and an S&P-rated bond, is stronger than the crypto lending boom it grew out of.
 
 Gold at $4,100 is 26% below its all-time high, and the collateral gets liquidated if it falls further. Whether this product matters depends on rates that haven't been published yet, and on whether November holds.
+
+## Related reading
+
+Track listings, unlocks and token moves in the [altcoin news hub]({{ '/category/altcoins/' | relative_url }}), or see the [full crypto news feed]({{ '/category/news/' | relative_url }}) for market-wide updates.
+For more context, see [Circle Arc Mainnet Goes Live: Wall Street Onchain]({{ '/news/circle-arc-mainnet-launch/' | relative_url }}).

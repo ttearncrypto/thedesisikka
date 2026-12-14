@@ -21,8 +21,20 @@ sources:
   - "https://www.coinbase.com/price/metaplex"
   - "https://www.ainvest.com/news/mplx-jumped-110-upbit-krw-listing-access-exit-2610"
   - "https://coinness.com/en/news/1162103"
+cover_image: /assets/articles-images/category-exchanges.png
+image_alt: 'Cover illustration for: Upbit Indonesia Lists Metaplex (MPLX) on BTC and USDT Markets'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+seo_title: "Upbit Indonesia Lists Metaplex (MPLX) on BTC, USDT"
+faq:
+  - q: "What happened?"
+    a: "Upbit Indonesia opened MPLX/BTC and MPLX/USDT trading at 12:00 WIB on October 22, 2026. Here is what Metaplex does and what traders should watch next."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-23. Upbit Indonesia opened MPLX/BTC and MPLX/USDT trading at 12:00 WIB on October 22, 2026, with deposits live 30 minutes after the notice and no IDR pair."
+  - q: "What are the key details?"
+    a: "Metaplex is the Solana tokenization protocol behind Token Metadata, Metaplex Core, Candy Machine, Bubblegum V2, Genesis, and the Agent Registry. Upbit's Korean KRW listing on October 20 briefly pushed MPLX up 110% to about $0.11; the token traded near $0.06 on October 23."
 ---
-
 Upbit Indonesia opened Metaplex (MPLX) trading against BTC and USDT at 12:00 WIB on October 22, 2026. The notice said deposits would open 30 minutes after it was published. Indonesian users now have two crypto-quoted pairs, and there is no rupiah market.
 
 MPLX is an SPL token on Solana, so the first practical check before moving coins is the network shown in the app. A transfer on the wrong chain can fail to credit.
@@ -80,3 +92,8 @@ Also track Agent Tokens and MPL-3643, the permissioned token standard Metaplex u
 ## Bottom line
 
 MPLX now trades against BTC and USDT on Upbit Indonesia, with no rupiah pair. The token has real fee revenue, a DAO treasury that holds roughly a third of supply, and a fresh Korean listing pop in its recent history. The Indonesian listing is live, but the next move depends on liquidity in the two new books and whether protocol fees stop sliding.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Binance Confirms $6.3B Hack, Reserves $6.34B as Withdrawals Pause]({{ '/news/binance-6-3b-hack/' | relative_url }}).

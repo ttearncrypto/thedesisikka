@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Dec 4, 2026: Full List"
-seo_title: "Binance WOTD Answers Dec 4, 2026"
+seo_title: "Binance WOTD Answers Dec 4: Trust in Binance AI"
 date: 2026-12-04
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,8 +24,12 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "Binance lists 14 BNB for the Trust in Binance AI campaign. Users with at least five correct answers share a 4 BNB pool. A second 10 BNB pool goes to users with five correct answers who also hit $50 in non-zero fee trading volume or $30 in NEWT volume. Check the live campaign page in-app for the current terms."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
-
 Binance's Word of the Day for December 4, 2026 is live, and it is day five of the **Trust in Binance AI** theme. The round runs through December 6 at 23:59 UTC.
 
 Five puzzles are done, two are left. If you have four correct answers, two more chances this week get you over the line. If you are on three, the second daily play is the cleanest route to five before the final day.

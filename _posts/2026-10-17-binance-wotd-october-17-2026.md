@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Oct 17, 2026: Full List"
-seo_title: "Binance WOTD Answers Oct 17, 2026"
+seo_title: "Binance WOTD Answers Oct 17: Binance Intelligence Makes"
 date: 2026-10-17
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,8 +24,12 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "The Binance Intelligence Makes Finance Smarter cycle runs October 12 to October 18 with a 10,000 USDC pool split in two: 3,000 USDC for players who log at least five correct words, and 7,000 USDC for users who also do $50 in non-zero fee trading. Both pools pay by each player's share of right answers, capped at 5 USDC per user. Check the live campaign page in-app for the current terms."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
-
 Binance's Word of the Day for October 17, 2026 is live, and it is day six of the **Binance Intelligence Makes Finance Smarter** theme. The round runs through October 18. Solve today and you keep the streak alive heading into tomorrow's final day.
 
 Six days in, one to go. If you have banked five wins already, today is a victory lap. If you are sitting at four, this is the word that unlocks the 3,000 USDC qualifying pool. Miss it and tomorrow is the last shot.

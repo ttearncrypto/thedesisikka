@@ -3,8 +3,8 @@ layout: default
 permalink: /pages/learn/
 title: "Learn: Crypto Guides in Plain English"
 description: "The DESI Sikka's learn guides: crypto tax filing in India, exchange comparison, P2P on-ramps, wallet security and a plain-English crypto glossary."
+last_modified_at: '2026-10-14'
 ---
-
 <div class="meta-strip compact">
   <span>Learn</span>
   <span>Guides &amp; reference</span>

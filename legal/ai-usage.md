@@ -3,8 +3,8 @@ layout: default
 permalink: /legal/ai-usage/
 title: "AI Usage Disclaimer"
 description: "How The DESI Sikka uses AI tools in research, drafting and editing, and where a human editor stays in charge of every published story."
+last_modified_at: '2026-10-09'
 ---
-
 <div class="meta-strip compact">
   <span>Trust &amp; Legal</span>
   <span>How we use AI</span>

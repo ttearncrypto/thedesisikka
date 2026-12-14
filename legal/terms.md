@@ -3,8 +3,8 @@ layout: default
 permalink: /legal/terms/
 title: "Terms of Use"
 description: "The terms that govern your use of The DESI Sikka website and the content published on it."
+last_modified_at: '2026-10-14'
 ---
-
 <div class="meta-strip compact">
   <span>Legal</span>
   <span>Last updated: October 2026</span>

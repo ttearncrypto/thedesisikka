@@ -3,8 +3,8 @@ layout: default
 permalink: /legal/privacy-policy/
 title: "Privacy Policy"
 description: "How The DESI Sikka collects, uses and protects your data, what analytics we run, and how to opt out."
+last_modified_at: '2026-10-14'
 ---
-
 <div class="meta-strip compact">
   <span>Legal</span>
   <span>Last updated: October 2026</span>

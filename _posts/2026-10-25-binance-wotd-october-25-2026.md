@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Oct 25, 2026: Full List"
-seo_title: "Binance WOTD Answers Oct 25, 2026"
+seo_title: "Binance WOTD Answers Oct 25: Building Agent Rails"
 date: 2026-10-25
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,6 +24,11 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "The Building Agent Rails cycle runs October 19 to October 25. Check the live campaign page in-app for the current prize pool and eligibility terms."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
 Binance's Word of the Day for October 25, 2026 is live, and it is day seven (final day) of the **Building Agent Rails** theme. The round closes tonight.
 

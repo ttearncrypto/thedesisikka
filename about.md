@@ -3,8 +3,8 @@ layout: default
 permalink: /about/
 title: "About The DESI Sikka"
 description: "About The DESI Sikka: who we are, the crypto topics we cover, why we started, and the plain-English editorial standards behind every story."
+last_modified_at: '2026-10-14'
 ---
-
 <div class="meta-strip compact">
   <span>About</span>
   <span>Est. 2026</span>

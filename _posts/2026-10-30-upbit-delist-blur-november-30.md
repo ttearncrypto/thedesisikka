@@ -17,6 +17,19 @@ sources:
   - "https://defillama.com/protocol/blur"
   - "https://lookonchain.com/feeds/79547"
   - "https://koinbulteni.com/en/upbit-to-end-trading-support-for-this-altcoin-date-announced-4-291445.html"
+cover_image: /assets/articles-images/category-exchanges.png
+image_alt: 'Cover illustration for: Upbit to Delist Blur (BLUR) on November 30, 2026'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+seo_title: "Upbit to Delist Blur (BLUR) on November 30"
+faq:
+  - q: "What happened?"
+    a: "Upbit Indonesia will stop BLUR/BTC trading at 13:00 WIB on November 30, 2026, after the investment warning on Blur from October 13, 2026 stayed unresolved."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-30. Upbit Indonesia will stop BLUR/BTC trading at 13:00 WIB on November 30, 2026, after the investment warning from October 13 stayed unresolved."
+  - q: "What are the key details?"
+    a: "Withdrawals stay open for 30 days, until December 29, 2026. Deposits are already closed. Blur plans to take down its website frontend and stop matching new Blend loans on November 12, 2026."
 ---
 Upbit Indonesia will stop BLUR/BTC trading at 13:00 WIB on November 30, 2026. The notice follows an investment warning the exchange placed on Blur on October 13, and a second review that found the issues behind it were not fixed.
 
@@ -77,3 +90,8 @@ Upbit's Korean platform also set a November 30 BLUR delisting, with its own with
 Upbit Indonesia closes BLUR/BTC at 13:00 WIB on November 30, 2026, and withdrawals end December 29. The delisting follows a warning the project could not clear, and it arrives two weeks after Blur's own frontend shutdown.
 
 If you hold BLUR on the exchange, put both dates in a calendar now. The trading deadline is the one that decides whether you sell or withdraw, and the withdrawal deadline is the one that decides whether you keep access to the coins.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Upbit Indonesia Lists Bubblemaps (BMT) and Nillion (NIL) on BTC and USDT]({{ '/news/upbit-indonesia-lists-bmt-nil/' | relative_url }}).

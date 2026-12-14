@@ -7,8 +7,8 @@ description: >-
   news, altcoin moves, DeFi explainers, exchange guides and the regulation
   updates that matter. Plain English, no jargon walls.
 
-# NOTE: `url` must be the host that actually serves this site. The custom domain
-# ttearncrypto.f9xr.org is the live origin; ttearncrypto.github.io/thedesisikka
+# NOTE: `url` + `baseurl` must be the canonical origin that actually serves this
+# site: https://ttearncrypto.f9xr.org/thedesisikka. The default GitHub Pages host
 # only 301-redirects to it. Pointing `url` at the redirecting host makes every
 # absolute URL we emit (sitemap <loc>, canonical, og:url, JSON-LD @id, feed
 # links) resolve through a redirect, and Google Search Console then rejects the
@@ -24,6 +24,7 @@ website_credit_url: "https://f9xr.org"
 
 # SEO / social cards ---------------------------------------------------------
 logo: "/assets/site-images/logo.png"
+publisher_logo: "/assets/site-images/publisher-logo-600.png"
 social_image: "/assets/site-images/og-default.png"
 image: "/assets/site-images/og-default.png"
 title_separator: "|"
@@ -113,12 +114,12 @@ titles_from_headings:
 # Categories used across the site --------------------------------------------
 site_categories:
   - { slug: news,       name: "News" }
-  - { slug: bitcoin,    name: "Bitcoin", indexable: false }
-  - { slug: ethereum,   name: "Ethereum", indexable: false }
-  - { slug: altcoins,   name: "Altcoins", indexable: false }
-  - { slug: regulation, name: "Regulation", indexable: false }
+  - { slug: bitcoin,    name: "Bitcoin" }
+  - { slug: ethereum,   name: "Ethereum" }
+  - { slug: altcoins,   name: "Altcoins" }
+  - { slug: regulation, name: "Regulation" }
   - { slug: defi,       name: "DeFi & Web3" }
-  - { slug: exchanges,  name: "Exchanges & How-to", indexable: false }
+  - { slug: exchanges,  name: "Exchanges & How-to" }
   - { slug: todays-combo, name: "Today's Combo", indexable: false }
   - { slug: press, name: "Press Releases", indexable: false }
 
@@ -130,6 +131,7 @@ header_nav:
   inline:
     - { name: "News",        url: "/category/news/" }
     - { name: "DeFi & Web3", url: "/category/defi/" }
+    - { name: "WOTD Answers", url: "/pages/binance-wotd-answers/" }
   dropdown:
     label: "More"
     groups:
@@ -142,7 +144,6 @@ header_nav:
           - { name: "Exchanges & How-to",  url: "/category/exchanges/" }
       - name: "Tools"
         links:
-          - { name: "Today's Combo",       url: "/category/todays-combo/" }
           - { name: "Price Predictions",   url: "/pages/predictions/" }
           - { name: "Airdrops",            url: "/pages/airdrops/" }
           - { name: "Videos",              url: "/pages/videos/" }

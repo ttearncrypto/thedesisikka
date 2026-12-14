@@ -4,7 +4,7 @@ seo_title: "SEC Regulation Crypto Assets Comments Close"
 date: 2026-10-21
 categories: [regulation, news]
 tags: [featured]
-description: "The SEC's comment period on Regulation Crypto Assets closed October 20 with 100+ letters from crypto firms and Wall Street. Here's what they asked to change."
+description: "The SEC comment period on Regulation Crypto Assets closed Oct 20 with 100+ letters from crypto firms and Wall Street. Here is what they want changed."
 summary:
   - "The SEC's public comment period on Regulation Crypto Assets closed October 20, with more than 100 letters filed."
   - "The proposal would let startups raise up to $5 million over four years and projects up to $75 million per 12 months without full securities registration."
@@ -16,8 +16,19 @@ sources:
   - "https://www.sec.gov/newsroom/press-releases/2026-76-sec-proposes-new-regulation-crypto-assets"
   - "https://www.federalregister.gov/documents/2026/08/21/2026-17183/regulation-crypto-assets"
   - "https://www.tokenpost.com/news/regulation/35584"
+cover_image: /assets/articles-images/category-regulation.png
+image_alt: 'Cover illustration for: SEC''s Regulation Crypto Assets Comment Period Closes With Over 100 Letters'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+faq:
+  - q: "What happened?"
+    a: "The SEC's comment period on Regulation Crypto Assets closed October 20 with 100+ letters from crypto firms and Wall Street. Here's what they asked to change."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-21. The SEC's public comment period on Regulation Crypto Assets closed October 20, with more than 100 letters filed."
+  - q: "What are the key details?"
+    a: "The proposal would let startups raise up to $5 million over four years and projects up to $75 million per 12 months without full securities registration. Hyperliquid's policy arm wants the SEC to confirm that free airdrops are not securities; SIFMA wants investor-protection questions settled before the five-year innovation exemption runs."
 ---
-
 The SEC's public comment period on Regulation Crypto Assets closed October 20. More than 100 letters are sitting in the file, and each one is a pitch for how the first US offering rule written for crypto tokens should read.
 
 This is the rule that decides how projects raise money in the United States without registering every sale as a securities offering. The comments now go to SEC staff, who can revise the proposal, water it down, or start over. Nothing is final until the agency adopts text.
@@ -49,3 +60,7 @@ What to watch if you hold tokens: the airdrop language decides whether assets yo
 ## Bottom line
 
 The comment file on Regulation Crypto Assets is closed with more than 100 letters in it, and the SEC now decides how much of the industry's wish list becomes the rule. Watch the airdrop language, the safe-harbor certification, and the December 14 deadline on the market-structure pair. Until the agency adopts text, the August proposal is still just a proposal.
+
+## Related reading
+
+Policy changes land first in the [crypto regulation hub]({{ '/category/regulation/' | relative_url }}). For India-specific tax and compliance context, start with the [learn guides]({{ '/pages/learn/' | relative_url }}) and the [crypto news feed]({{ '/category/news/' | relative_url }}).

@@ -1,10 +1,10 @@
 ---
 title: "Turkmenistan's Crypto Law Is Live: Miners Must Register, Exchanges Need Licences"
-seo_title: "Turkmenistan Crypto Law 2026: Miner Registration and Exchange Licences"
+seo_title: "Turkmenistan Crypto Law: Miners Must Register"
 date: 2026-10-22
 categories: [regulation, news]
 tags: [featured]
-description: "Turkmenistan's virtual asset law took effect on January 1, 2026. Miners must register with the Central Bank, exchanges need licences, and crypto is not legal tender."
+description: "Turkmenistan virtual asset law took effect Jan 1, 2026. Miners must register with the Central Bank, exchanges need licences, crypto is not legal tender."
 summary:
   - "Turkmenistan's Law on Virtual Assets took effect on January 1, 2026, with the Central Bank of Turkmenistan as the key regulator."
   - "Every miner has to complete mandatory electronic registration with the Central Bank, and covert mining is banned outright."
@@ -19,8 +19,19 @@ sources:
   - "https://timesca.com/turkmenistans-digital-push-gains-ground-despite-tight-internet-controls/"
   - "https://datareportal.com/reports/digital-2026-turkmenistan"
   - "https://pulse.internetsociety.org/en/reports/tm/"
+cover_image: /assets/articles-images/category-regulation.png
+image_alt: 'Cover illustration for: Turkmenistan''s Crypto Law Is Live: Miners Must Register, Exchanges Need Licences'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+faq:
+  - q: "What happened?"
+    a: "Turkmenistan's virtual asset law took effect on January 1, 2026. Miners must register with the Central Bank, exchanges need licences, and crypto is not legal tender."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-22. Turkmenistan's Law on Virtual Assets took effect on January 1, 2026, with the Central Bank of Turkmenistan as the key regulator."
+  - q: "What are the key details?"
+    a: "Every miner has to complete mandatory electronic registration with the Central Bank, and covert mining is banned outright. Crypto exchanges and virtual asset service providers can operate only under a licence issued by the Central Bank."
 ---
-
 Turkmenistan's law on virtual assets took effect on January 1, 2026. It legalises crypto mining and exchange operations, hands the file to the Central Bank of Turkmenistan, and makes electronic registration mandatory for every miner.
 
 Ten months on, the part worth reading closely is what the law refuses to give you. Crypto still isn't legal tender, and the state won't cover you if it all goes wrong.
@@ -81,3 +92,7 @@ For context on how tight things remain: Reporters Without Borders ranked Turkmen
 Turkmenistan has done something most of its neighbours haven't: one law, one named regulator, mandatory miner registration from day one, and a five-year Roadmap behind it. Mining and exchanges are legal and supervised. Crypto still isn't money in the country, and the state won't cover your losses.
 
 The open question is implementation. Licence numbers, registered rig counts and whether the Central Bank publishes anything will tell you whether this is a functioning market or a paper one.
+
+## Related reading
+
+Policy changes land first in the [crypto regulation hub]({{ '/category/regulation/' | relative_url }}). For India-specific tax and compliance context, start with the [learn guides]({{ '/pages/learn/' | relative_url }}) and the [crypto news feed]({{ '/category/news/' | relative_url }}).

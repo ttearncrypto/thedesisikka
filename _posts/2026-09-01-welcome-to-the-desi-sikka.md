@@ -14,9 +14,20 @@ keywords: "the desi sikka, crypto news, bitcoin news, ethereum news, crypto expl
 cover_image: /assets/site-images/logo.png
 image_alt: "The DESI Sikka logo"
 cover_caption: "The DESI Sikka: crypto news, zero jargon."
+og_image_width: 800
+og_image_height: 436
+sources:
+  - "https://ttearncrypto.f9xr.org/thedesisikka/legal/editorial-policy/"
+faq:
+  - q: "What happened?"
+    a: "The DESI Sikka launches as a global crypto news desk with one rule: zero jargon. Bitcoin, altcoin, and regulation coverage in plain English."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-09-01. The DESI Sikka is a new crypto news desk built around one idea: crypto news, zero jargon."
+  - q: "What are the key details?"
+    a: "We cover bitcoin, ethereum, altcoins, DeFi, exchanges, regulation, and daily trading combos worldwide, in plain English. Every story passes a fact-check, a voice-check, and a clarity pass before it ships."
+last_modified_at: '2026-12-12'
 ---
-
-The DESI Sikka is a new global crypto news desk that launched on September 1, 2026 with one rule: crypto news, zero jargon. We cover bitcoin, ethereum and altcoin moves, DeFi and Web3 explainers, exchange guides, regulation and daily trading combos in plain English, with deep coverage of India. Every story runs through a fact-check, a voice-check, and a clarity pass before it ships.
+The DESI Sikka is a global crypto news desk that launched on September 1, 2026 with one rule: crypto news, zero jargon. We cover bitcoin, ethereum and altcoin moves, DeFi, exchange guides, regulation and daily Binance WOTD answers in plain English, with deep coverage of India. Every story gets a fact-check before it ships.
 
 ## What The DESI Sikka covers
 

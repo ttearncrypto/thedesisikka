@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Sept 29, 2026: Full List"
-seo_title: "Binance WOTD Answers Sept 29, 2026"
+seo_title: "Binance WOTD Answers Sep 29: IPOs Are Moving On-Chain"
 date: 2026-09-29
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,8 +24,12 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "For the IPOs Are Moving On-Chain cycle, Binance lists a 10,000 USDC pool, and the activity runs from September 28 to October 4. Five correct words plus $50 in equivalent trading volume qualifies you for a share. Check the live campaign page in-app for the current terms."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
-
 Binance's Word of the Day for September 29, 2026 is live, and it is day two of the **IPOs Are Moving On-Chain** theme. The round runs through October 4.
 
 One win in the bank, and five days left in the round. Clear five correct words this week and you qualify for a share of the 10,000 USDC pool. Skipped a day or two? The two-games-a-day trick still gets you back on track.

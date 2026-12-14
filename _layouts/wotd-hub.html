@@ -23,11 +23,11 @@ layout: default
 
   {% if wotd_posts.size > 0 %}
   <div class="post-grid" style="margin-top:2.5rem;">
-    {% for post in wotd_posts limit: 60 %}
+    {% for post in wotd_posts limit: 200 %}
       {% include post-card.html post=post %}
     {% endfor %}
   </div>
-  {% if wotd_posts.size > 60 %}<p class="empty-note" style="margin-top:1.5rem;">Older daily answers appear in the <a href="{{ '/archive/' | relative_url }}">full archive</a>.</p>{% endif %}
+  {% if wotd_posts.size > 200 %}<p class="empty-note" style="margin-top:1.5rem;">Older daily answers appear in the <a href="{{ '/archive/' | relative_url }}">full archive</a>.</p>{% endif %}
   {% else %}
   <div style="margin-top:2rem;">
     <p class="empty-note">{{ page.empty_note | default: 'Nothing here yet. New answers land here as we publish them.' }}</p>
@@ -47,7 +47,7 @@ layout: default
   "mainEntity": {
     "@type": "ItemList",
     "itemListElement": [
-      {% for post in wotd_posts limit: 60 %}
+      {% for post in wotd_posts limit: 200 %}
       {
         "@type": "ListItem",
         "position": {{ forloop.index }},

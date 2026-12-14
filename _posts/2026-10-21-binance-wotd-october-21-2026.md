@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Oct 21, 2026: Full List"
-seo_title: "Binance WOTD Answers Oct 21, 2026"
+seo_title: "Binance WOTD Answers Oct 21: Building Agent Rails"
 date: 2026-10-21
 last_modified_at: 2026-10-22
 categories: [todays-combo, news]
@@ -25,8 +25,11 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "The Building Agent Rails campaign runs October 19 to October 25 with a 10,000 USDC pool split in two: 3,000 USDC for players who log at least five correct words, and 7,000 USDC for users who also do $50 in non-zero fee trading. Both pools pay by each player's share of right answers, capped at 5 USDC per user. Check the live campaign page in-app for the current terms."
+og_image_width: 1376
+og_image_height: 768
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
-
 Binance's Word of the Day for October 21, 2026 is live, and it is day three of the **Building Agent Rails** theme. The round runs through October 25.
 
 Three days in, four to go. The window closes October 25 at 23:59 UTC, and five correct words is the bar for the qualifying pool. Even with a miss, two games a day keep the streak math on your side.

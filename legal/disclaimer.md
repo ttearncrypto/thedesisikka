@@ -3,8 +3,8 @@ layout: default
 permalink: /legal/disclaimer/
 title: "Disclaimer"
 description: "The DESI Sikka publishes crypto news and education, not financial advice. Read this before acting on anything you find here."
+last_modified_at: '2026-10-09'
 ---
-
 <div class="meta-strip compact">
   <span>Legal</span>
   <span>Read before you trade</span>

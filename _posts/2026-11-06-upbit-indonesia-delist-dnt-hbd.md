@@ -20,8 +20,20 @@ sources:
   - "https://hive.io/hbd"
   - "https://api.upbit.com/v1/ticker?markets=BTC-DNT"
   - "https://api.upbit.com/v1/ticker?markets=BTC-HBD"
+cover_image: /assets/articles-images/category-exchanges.png
+image_alt: 'Cover illustration for: Upbit Indonesia to Delist district0x (DNT) and Hive Dollar (HBD) on December 7, 2026'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+seo_title: "Upbit Indonesia to Delist DNT and HBD on Dec 7"
+faq:
+  - q: "What happened?"
+    a: "Upbit Indonesia will halt DNT/BTC and HBD/BTC at 13:00 WIB on December 7, 2026, after October 16 warnings went unresolved. Withdrawals end January 5, 2027."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-11-06. Upbit Indonesia will stop DNT/BTC and HBD/BTC trading at 13:00 WIB on December 7, 2026, which is 06:00 UTC. Withdrawals stay open until January 5, 2027."
+  - q: "What are the key details?"
+    a: "Both assets were designated Investment Warning assets on October 16, 2026, and deposits were suspended at the same time. district0x (DNT) is an Ethereum governance token for a network of decentralized marketplaces. It trades about 98% below its 2021 high."
 ---
-
 Upbit Indonesia will stop DNT/BTC and HBD/BTC trading at 13:00 WIB on December 7, 2026, which is 06:00 UTC. The exchange said the investment warnings it placed on district0x (DNT) and Hive Dollar (HBD) on October 16 have not been resolved.
 
 Withdrawals stay open for 30 days after the delisting, until January 5, 2027. Deposits for both assets are already closed.
@@ -86,3 +98,6 @@ If you hold either asset on another venue, read that venue's notice. This schedu
 Upbit Indonesia closes DNT/BTC and HBD/BTC at 13:00 WIB on December 7, 2026. Withdrawals run until January 5, 2027. Both delistings follow warnings the projects could not clear.
 
 DNT is a 2017 Ethereum governance token trading near $0.008. HBD is Hive's stablecoin, quoted at a steep premium on the exchange that is about to drop it. If you hold either one there, put both dates in a calendar and decide before the cut-off.
+
+## Related reading
+For more context, see [Upbit Indonesia Lists CARDS and POD on BTC and USDT Markets]({{ '/news/upbit-indonesia-lists-cards-pod/' | relative_url }}). For the mechanics behind this story, start with the [learn guides]({{ '/pages/learn/' | relative_url }}).

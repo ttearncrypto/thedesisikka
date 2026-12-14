@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Sept 7, 2026: Full List"
-seo_title: "Binance WOTD Answers Sept 7, 2026"
+seo_title: "Binance WOTD Answers Sep 7: Binance Agent OS Trading"
 date: 2026-09-07
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,8 +24,12 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "For the Binance Agent OS Trading cycle, community trackers list the pool at 10,000 USDC, shared among players who keep a correct daily streak. Binance can change the pool or rules without notice, so check the live campaign page in-app."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
-
 Binance's Word of the Day for September 7, 2026 is live, and the answer list depends on how many tiles your grid shows. The current round runs under the theme **Binance Agent OS Trading** and stays open through September 13. Get the right word and you earn points in this cycle's campaign pool.
 
 **September 7 answer:** SKILL (5 letters), per community trackers.

@@ -1,6 +1,6 @@
 ---
 title: "Binance WOTD Answers Oct 29, 2026: Full List"
-seo_title: "Binance WOTD Answers Oct 29, 2026"
+seo_title: "Binance WOTD Answers Oct 29: Start with Binance AI Pro"
 date: 2026-10-29
 categories: [todays-combo, news]
 tags: [combo]
@@ -24,6 +24,11 @@ faq:
     a: "Open the Binance app, tap More, then Gifts and Campaigns, then Word of the Day. Guess a hidden crypto word; green means the letter is right, yellow means it is in the word but misplaced, and grey means it is not in the word."
   - q: "How much can you earn from Binance WOTD today?"
     a: "The Start with Binance AI Pro cycle runs October 26 to November 1 and lists 14 BNB in total: 4 BNB for users with at least five correct answers and 10 BNB for users who also complete a trading task, capped at 0.01 BNB per user. Check the live campaign page in-app for the current terms."
+og_image_width: 1376
+og_image_height: 768
+last_modified_at: '2026-12-12'
+sources:
+  - "https://www.binance.com/en/support/announcement"
 ---
 Binance's Word of the Day for October 29, 2026 is live, and it is day four of the **Start with Binance AI Pro** theme. The round runs through November 1.
 

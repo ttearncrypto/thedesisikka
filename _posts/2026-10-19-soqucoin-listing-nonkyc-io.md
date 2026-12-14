@@ -16,11 +16,24 @@ sources:
   - "https://safetrade.com/announcements/soqucoin-listing"
   - "https://soqucoin.org/migration"
   - "https://www.halborn.com/audits/soqucoin"
-cover_image: https://images.nonkyc.io/announce/f45babf4-7b21-46bb-bd00-7ecdadaa26fa.webp
+cover_image: /assets/articles-images/soqucoin-listing-nonkyc-hero.webp
 cover_caption: "SOQUCOIN (SOQ) trading went live on NonKYC.io with SOQ/USDT and SOQ/BTC markets on October 18, 2026."
+image_alt: 'Cover illustration for: Soqucoin Goes Live on NonKYC.io With SOQ/BTC and SOQ/USDT Markets'
+og_image_width: 1200
+og_image_height: 675
+last_modified_at: '2026-12-12'
+seo_title: "Soqucoin Goes Live on NonKYC With SOQ Markets"
+faq:
+  - q: "What happened?"
+    a: "Soqucoin (SOQ) is live on NonKYC.io. BTC and USDT markets opened October 18 at 18:30 UTC, deposits and withdrawals are active, minimum deposit 5,000 SOQ."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-10-19. SOQ/USDT and SOQ/BTC markets opened on NonKYC.io at 18:30 UTC on October 18, 2026, with deposits and withdrawals active and a 5,000 SOQ minimum deposit."
+  - q: "What are the key details?"
+    a: "Soqucoin is a Scrypt proof-of-work chain merge-mined with Litecoin that signs every transaction with NIST's ML-DSA-44 post-quantum standard. NonKYC is Soqucoin's second exchange after SafeTrade; early SOQ/USDT trading printed near $0.000149 within hours of the open."
 ---
+<p class="affiliate-note"><em>Disclosure: some links on this page are Binance referral links. We may earn a commission if you sign up, at no extra cost to you. It does not change our coverage.</em></p>
 
-Soqucoin (SOQ) started trading on [NonKYC.io](https://nonkyc.io/?ref=657ee52b7dcff9a0fc0cfa38) at 18:30 UTC on October 18, 2026, opening in two markets: SOQ/USDT and SOQ/BTC. Deposits and withdrawals are live, the minimum deposit is 5,000 SOQ, and it is the post-quantum Scrypt coin's second exchange listing, five days after its mainnet launch.
+Soqucoin (SOQ) started trading on <a href="https://nonkyc.io/?ref=657ee52b7dcff9a0fc0cfa38" rel="sponsored nofollow noopener" target="_blank">NonKYC.io</a> at 18:30 UTC on October 18, 2026, in SOQ/USDT and SOQ/BTC markets. Deposits and withdrawals are live, the minimum deposit is 5,000 SOQ. It is the post-quantum Scrypt coin's second listing, five days after mainnet.
 
 ## What is Soqucoin?
 
@@ -58,3 +71,8 @@ The project has said applications are in at CoinMarketCap and CoinGecko, and a t
 ## Bottom line
 
 SOQ now trades against both USDT and BTC on a no-KYC exchange, five days into mainnet. The post-quantum signatures and Litecoin merge-mining are real and audited. The order books are thin. Watch whether pool liquidity and volume grow past the first week before drawing conclusions about demand.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [Upbit Indonesia Lists Metaplex (MPLX) on BTC and USDT Markets]({{ '/news/upbit-indonesia-lists-mplx/' | relative_url }}).

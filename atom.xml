@@ -16,7 +16,8 @@ sitemap: false
     <email>{{ site.data.authors.newsdesk.email | default: site.email }}</email>
     <uri>{{ site.url }}{{ site.baseurl }}{{ site.data.authors.newsdesk.url | default: '/author/f9xr/' }}</uri>
   </author>
-  {% for post in site.posts limit: 20 %}
+  {% assign feed_posts = site.posts | where_exp: "p", "p.categories[0] != 'todays-combo'" %}
+  {% for post in feed_posts limit: 20 %}
   {% assign atom_slug = post.author | default: 'newsdesk' %}{% assign atom_author = site.data.authors[atom_slug] | default: site.data.authors.newsdesk %}
   {% assign atom_img = post.cover_image | default: post.image | default: site.image %}
   <entry>

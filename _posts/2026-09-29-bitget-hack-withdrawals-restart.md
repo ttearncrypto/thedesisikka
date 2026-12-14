@@ -20,8 +20,19 @@ sources:
   - "https://en.cryptonomist.ch/2026/09/28/bitget-withdrawal-resumption-2"
   - "https://cybermerge.com/stories/bitget-hot-wallet-hack-dprk-suspected"
   - "https://x.com/bitget/status/2103695497458557342"
+cover_image: /assets/articles-images/category-exchanges.png
+image_alt: 'Cover illustration for: Bitget Hack: Ethereum Withdrawals Reopen Sept 29, USDT Waits Until Sept 30 After $387.5M Theft'
+og_image_width: 1200
+og_image_height: 630
+last_modified_at: '2026-12-12'
+faq:
+  - q: "What happened?"
+    a: "Bitget reopened Ethereum withdrawals on September 29 after a $387.5M hot wallet hack. USDT follows September 30, with all remaining assets due October 2."
+  - q: "When did this happen?"
+    a: "This report is dated 2026-09-29. Bitget flagged unauthorized transfers from some of its hot wallets at 18:31 UTC on September 24 and paused withdrawals while trading and deposits stayed open."
+  - q: "What are the key details?"
+    a: "The loss estimate moved from about $351.6 million to roughly $387.5 million after Bitget traced more transactions from the same incident, including Zcash and TRON holdings. Bitcoin withdrawals reopened September 28, Ethereum followed September 29, and USDT is scheduled for September 30, with remaining tokens, fiat and P2P due October 2."
 ---
-
 Bitget reopened Ethereum withdrawals at 08:00 UTC on September 29, two days after restarting Bitcoin, following a $387.5 million theft from the exchange's hot wallets on September 24. USDT withdrawals are scheduled for September 30, and every remaining asset by October 2.
 
 The short version: the money is already gone, and what is left is whether the exchange can walk customers back to full access one network at a time. Bitcoin on Tuesday went as scheduled. Ethereum this morning did too.
@@ -89,3 +100,8 @@ The tax rules have not moved. Income from transferring a virtual digital asset i
 The theft happened in minutes and the funds are already in attacker-controlled wallets. Everything since has been administrative.
 
 Bitcoin on September 28 and Ethereum on September 29 both went live on schedule. USDT tomorrow matters most, because that is where most idle balances sit. If it slips, the October 2 date is the one to start doubting.
+
+## Related reading
+
+More exchange news and how-to guides sit in the [exchanges hub]({{ '/category/exchanges/' | relative_url }}). If you are here for the daily Binance puzzle, the [WOTD answer hub]({{ '/pages/binance-wotd-answers/' | relative_url }}) keeps every list in one place.
+For more context, see [DWF Labs Affiliates Sue BitGo for $141 Million Over Alleged Token Sales]({{ '/news/dwf-labs-sue-bitgo-141m/' | relative_url }}).
